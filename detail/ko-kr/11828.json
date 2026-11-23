@@ -5,16 +5,795 @@
   "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/08b8d6675d4ddf956f7d46aba8d51fd1_3498151149710385733.png",
   "headerImgUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/a1814cf7457f3db0fa0ac9164f7254bd_5277212138074858650.png",
   "filterValues": {
-    "characterWeapon": "한손검",
-    "characterVision": "번개 원소",
     "characterRegion": "스네즈나야",
-    "characterRarity": "★4",
-    "characterProperty": "공격력"
+    "characterProperty": "공격력",
+    "characterVision": "번개 원소",
+    "characterWeapon": "한손검",
+    "characterRarity": "★4"
   },
   "menuId": 2,
   "menuName": "캐릭터 도감",
   "version": 1794655181,
   "components": {
+    "map": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1&lang=ko-kr#/map/2?shown_types=875&center=-8048.94,-4826.23&zoom=-0.50",
+    "summaryList": [
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d08376990bccefadc9e38df3d064778a_5124897966691864116.png",
+        "name": "「연속 제압의 순서」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "특수 강공격 <color=#ffd780>대포·근접 포격</color> 발동 후, 발레리의 원소 에너지가 6pt 회복된다. 특수 강공격 발동 시 소모한 <color=#ffd780>대포 에너지</color> 가 40pt를 초과할 경우, 초과량 10pt마다 발레리의 원소 에너지가 추가로 1.5pt 회복된다. 특수 강공격 <color=#ffd780>대포·근접 포격</color> 을 발동할 때마다 해당 방식을 통해 발레리의 원소 에너지가 최대 15pt 회복된다. 해당 효과는 15초마다 최대 1회 발동된다.\n또한, 전투 상태에 진입할 때마다 발레리가 최초로 원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 을 발동하면 기존의 150%에 해당하는 <color=#ffd780>대포 에너지</color> 를 추가로 획득한다"
+          }
+        ]
+      },
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/a7e72bb64a0b4b2de6b0f5ee420e6800_428413369746330387.png",
+        "name": "「집단 돌격의 대형」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 발동 후 18초 동안 주변에 있는 파티 내 모든 캐릭터의 원소 마스터리가 100pt 증가한다.\n또한, 번개 방패 보호막의 보호를 받고 있을 때 발레리의 <color=#ffd780>대포 에너지</color> 가 최대치에 도달한 상태에서 <color=#ffd780>대포 에너지</color> 획득 효과 발동 시, 효과가 번개 방패 보호막의 피해 흡수량을 증가시키는 것으로 전환된다. 초과된 <color=#ffd780>대포 에너지</color> 1pt마다 번개 방패 보호막의 피해 흡수량이 발레리 공격력의 8%만큼 증가하며, 해당 방식을 통해 초과된 <color=#ffd780>대포 에너지</color> 를 최대 20pt 전환할 수 있다"
+          }
+        ]
+      },
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/76a4a8ea32bbe9fdb4ea2480fb00d4a6_6174977861609231698.png",
+        "name": "「근접 전투의 각오」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "일반 공격 <color=#ffd780>근위 전술·검과 방패</color> 의 스킬 레벨+3\n최대 Lv.15까지 상승"
+          }
+        ]
+      },
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/04470c315c9c0d818658bb45d461da18_5011201009571293352.png",
+        "name": "「희생 감내의 결의」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "<color=#ffd780>대포 에너지</color> 의 최대치가 30pt 증가하고, 획득 효율이 30% 증가한다.\n또한 돌파 특성 <color=#ffd780>이동 탄막 사격</color> 의 효과가 강화된다: 원소폭발을 발동할 때마다 해당 특성을 통해 최대 104pt의 <color=#ffd780>대포 에너지</color> 를 획득할 수 있다. 돌파 특성 <color=#ffd780>이동 탄막 사격</color> 을 해금해야 한다"
+          }
+        ]
+      },
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/473cd46f37e91d19a671721a881d9067_8353505727842590090.png",
+        "name": "「분할 섬멸의 전술」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 의 스킬 레벨+3\n최대 Lv.15까지 상승"
+          }
+        ]
+      },
+      {
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/1d42b060dc799c3efcd08ce5bb544025_6801458412120026314.png",
+        "name": "「적진 돌파의 기세」",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "특수 강공격 <color=#ffd780>대포·근접 포격</color> 과 원소폭발 <color=#ffd780>화력 집중·번개 포격</color> 의 <color=#ffd780>번개 확산탄</color> 이 강화된다: 주는 피해가 100% 증가하고, 적에게 명중한 후 7초 동안 적이 받는 <color=#ffacff>번개 원소 피해</color> 의 치명타 확률이 10% 증가한다. 만약 받는 <color=#ffacff>번개 원소 피해</color> 가 별 초전도 반응 피해일 경우, 해당 피해의 치명타 피해도 40% 증가한다"
+          }
+        ]
+      }
+    ],
+    "ascension": [
+      {
+        "key": "Lv.1",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "-",
+              "839"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "-",
+              "21"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "-",
+              "59"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "-",
+              "0.0%"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "Lv.20",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "2,155",
+              "2,782"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "55",
+              "71"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "151",
+              "195"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "0.0%",
+              "0.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 20000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 905,
+            "name": "승리의 자수정 가루",
+            "desc": "캐릭터 돌파 소재",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Sliver_icon.png",
+            "amount": 1
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 3
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11367,
+            "name": "환상의 요정 가루",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "key": "Lv.40",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "4,167",
+              "4,612"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "106",
+              "117"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "293",
+              "324"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "0.0%",
+              "6.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 40000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 904,
+            "name": "승리의 자수정 조각",
+            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Fragment_icon.png",
+            "amount": 3
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11366,
+            "name": "키메라의 꽁지깃",
+            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
+            "amount": 2
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 10
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11367,
+            "name": "환상의 요정 가루",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "key": "Lv.50",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "5,305",
+              "5,898"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "135",
+              "150"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "373",
+              "414"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "6.0%",
+              "12.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 60000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 904,
+            "name": "승리의 자수정 조각",
+            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Fragment_icon.png",
+            "amount": 6
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11366,
+            "name": "키메라의 꽁지깃",
+            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
+            "amount": 4
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 20
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11368,
+            "name": "환상의 요정 조각",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+            "amount": 12
+          }
+        ]
+      },
+      {
+        "key": "Lv.60",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "6,591",
+              "7,037"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "168",
+              "179"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "463",
+              "494"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "12.0%",
+              "12.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 80000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 903,
+            "name": "승리의 자수정 덩이",
+            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Chunk_icon.png",
+            "amount": 3
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11366,
+            "name": "키메라의 꽁지깃",
+            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
+            "amount": 8
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 30
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11368,
+            "name": "환상의 요정 조각",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+            "amount": 18
+          }
+        ]
+      },
+      {
+        "key": "Lv.70",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "7,729",
+              "8,174"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "197",
+              "208"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "543",
+              "574"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "12.0%",
+              "18.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 100000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 903,
+            "name": "승리의 자수정 덩이",
+            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Chunk_icon.png",
+            "amount": 6
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11366,
+            "name": "키메라의 꽁지깃",
+            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
+            "amount": 12
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 45
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11369,
+            "name": "환상의 요정 결정",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+            "amount": 12
+          }
+        ]
+      },
+      {
+        "key": "Lv.80",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "8,867",
+              "9,312"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "226",
+              "237"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "623",
+              "654"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "18.0%",
+              "24.0%"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 757,
+            "name": "모라",
+            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+            "amount": 120000
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 902,
+            "name": "승리의 자수정",
+            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」<br/>「내 백성들에게 꿈을 약속한 적 있다. 바로 천년만년 변하지 않는 『영원』이다」",
+            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Gemstone_icon.png",
+            "amount": 6
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11366,
+            "name": "키메라의 꽁지깃",
+            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
+            "amount": 20
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 13631,
+            "name": "요정쑥",
+            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
+            "amount": 60
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 11369,
+            "name": "환상의 요정 결정",
+            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+            "amount": 24
+          }
+        ]
+      },
+      {
+        "key": "Lv.90",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "10,005",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "255",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "703",
+              "-"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "24.0%",
+              "-"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 8629,
+            "name": "주인 없는 운명의 별",
+            "desc": "상한 돌파에 필요한 진귀한 소재.<br>아직 운명의 일부가 되지 못한 주인 없는 운명의 별은, 다시 세상의 노래 속으로 엮어줄 목소리를 기다리고 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/10/fcf6bd2c27541ac741517bba5de4c843_2133123372902285424.png",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "key": "Lv.95",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "10,351",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "287",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "727",
+              "-"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "24.0%",
+              "-"
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "type": "CustomEntry",
+            "epId": 8629,
+            "name": "주인 없는 운명의 별",
+            "desc": "상한 돌파에 필요한 진귀한 소재.<br>아직 운명의 일부가 되지 못한 주인 없는 운명의 별은, 다시 세상의 노래 속으로 엮어줄 목소리를 기다리고 있다",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/10/fcf6bd2c27541ac741517bba5de4c843_2133123372902285424.png",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "key": "Lv.100",
+        "combatStats": [
+          {
+            "key": "",
+            "values": [
+              "돌파 전",
+              "돌파 후"
+            ]
+          },
+          {
+            "key": "기초 HP",
+            "values": [
+              "10,697",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 공격력",
+            "values": [
+              "320",
+              "-"
+            ]
+          },
+          {
+            "key": "기초 방어력",
+            "values": [
+              "752",
+              "-"
+            ]
+          },
+          {
+            "key": "공격력",
+            "values": [
+              "24.0%",
+              "-"
+            ]
+          }
+        ]
+      }
+    ],
+    "videoCollection": [
+      {
+        "title": "7.2 버전 이벤트 기원 알림 #원신 #원신스네즈나야",
+        "url": "https://youtu.be/_a7D4CNW1bQ?si=VkurFWqZe_sYMnmZ",
+        "coverUrl": "https://i.ytimg.com/vi/_a7D4CNW1bQ/maxresdefault.jpg",
+        "duration": 31
+      },
+      {
+        "title": "발레리‧천둥 요새 #원신 #발레리",
+        "url": "https://youtu.be/oZk41u-_3Wg?si=ReZcUQjDCxeHYVLh",
+        "coverUrl": "https://i.ytimg.com/vi/oZk41u-_3Wg/maxresdefault.jpg",
+        "duration": 15
+      },
+      {
+        "title": "원신 | 7.0 버전 PV: 「신이 사랑하지 않은 설국」",
+        "url": "https://youtu.be/8PmfGC0FbYc?si=7eVqQrSFMYuXtIJo",
+        "coverUrl": "https://i.ytimg.com/vi/8PmfGC0FbYc/maxresdefault.jpg",
+        "duration": 284
+      },
+      {
+        "title": "원신 | 미탸 캐릭터 PV-「조그만 잔재주」",
+        "url": "https://youtu.be/rFCCkJuqr_Y?si=FIqUhRdZEdbp1_QZ",
+        "coverUrl": "https://i.ytimg.com/vi/rFCCkJuqr_Y/maxresdefault.jpg",
+        "duration": 170
+      },
+      {
+        "title": "원신 | 애니메이션 컷신-「『죽음』은 늘 제멋대로이니」",
+        "url": "https://youtu.be/4LbKrQsWU4E?si=i5d7cA89PSyzIjRm",
+        "coverUrl": "https://i.ytimg.com/vi/4LbKrQsWU4E/maxresdefault.jpg",
+        "duration": 193
+      },
+      {
+        "title": "원신 | 애니메이션 컷신-「엇갈린 삶과 죽음의 흐름」",
+        "url": "https://youtu.be/IJk9dNAX6II?si=elUba3AVAljKhiKB",
+        "coverUrl": "https://i.ytimg.com/vi/IJk9dNAX6II/maxresdefault.jpg",
+        "duration": 284
+      },
+      {
+        "title": "원신 | 초월 PV——「몰아치는 눈보라」",
+        "url": "https://youtu.be/QSZr0n2MU1k?si=gfD8ZhNJtzIXglUF",
+        "coverUrl": "https://i.ytimg.com/vi/QSZr0n2MU1k/maxresdefault.jpg",
+        "duration": 315
+      },
+      {
+        "title": "천둥 요새·발레리 | 빈틈없는 수호 #원신스네즈나야 #발레리",
+        "url": "https://youtu.be/Kpw9o11YwSg?si=SFeEYG7lVZIF6tq5",
+        "coverUrl": "https://i.ytimg.com/vi/Kpw9o11YwSg/maxresdefault.jpg",
+        "duration": 12
+      }
+    ],
     "story": [
       {
         "title": "캐릭터 상세정보",
@@ -1741,117 +2520,778 @@
         ]
       }
     ],
-    "map": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1&lang=ko-kr#/map/2?shown_types=875&center=-8048.94,-4826.23&zoom=-0.50",
-    "summaryList": [
+    "talent": [
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d08376990bccefadc9e38df3d064778a_5124897966691864116.png",
-        "name": "「연속 제압의 순서」",
+        "title": "근위 전술·검과 방패",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/76a4a8ea32bbe9fdb4ea2480fb00d4a6_4985494531554622278.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "특수 강공격 <color=#ffd780>대포·근접 포격</color> 발동 후, 발레리의 원소 에너지가 6pt 회복된다. 특수 강공격 발동 시 소모한 <color=#ffd780>대포 에너지</color> 가 40pt를 초과할 경우, 초과량 10pt마다 발레리의 원소 에너지가 추가로 1.5pt 회복된다. 특수 강공격 <color=#ffd780>대포·근접 포격</color> 을 발동할 때마다 해당 방식을 통해 발레리의 원소 에너지가 최대 15pt 회복된다. 해당 효과는 15초마다 최대 1회 발동된다.\n또한, 전투 상태에 진입할 때마다 발레리가 최초로 원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 을 발동하면 기존의 150%에 해당하는 <color=#ffd780>대포 에너지</color> 를 추가로 획득한다"
+            "text": "<color=#ffd780>일반 공격</color>\n검으로 최대 3번 공격한다.\n<color=#ffd780>강공격</color>\n일정 스태미나를 소모해 전방으로 도약하고 지면을 내리쳐 주변의 적에게 물리 피해를 준다.\n발레리가 최소 40pt 이상의 <color=#ffd780>대포 에너지</color> 보유 시, 모든 <color=#ffd780>대포 에너지</color> 를 소모해 특수 강공격 <color=#ffd780>대포·근접 포격</color> 을 발동한다.\n<color=#ffd780>낙하 공격</color>\n공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다"
           }
-        ]
+        ],
+        "attributes": [
+          {
+            "key": "",
+            "values": [
+              "Lv.1",
+              "Lv.2",
+              "Lv.3",
+              "Lv.4",
+              "Lv.5",
+              "Lv.6",
+              "Lv.7",
+              "Lv.8",
+              "Lv.9",
+              "Lv.10",
+              "Lv.11"
+            ]
+          },
+          {
+            "key": "1단 공격 피해",
+            "values": [
+              "32.5%",
+              "35.1%",
+              "37.8%",
+              "41.5%",
+              "44.2%",
+              "47.2%",
+              "51.4%",
+              "55.5%",
+              "59.7%",
+              "64.2%",
+              "68.7%"
+            ]
+          },
+          {
+            "key": "2단 공격 피해",
+            "values": [
+              "29.3%",
+              "31.7%",
+              "34.1%",
+              "37.5%",
+              "39.9%",
+              "42.6%",
+              "46.4%",
+              "50.1%",
+              "53.9%",
+              "58.0%",
+              "62.1%"
+            ]
+          },
+          {
+            "key": "3단 공격 피해",
+            "values": [
+              "45.4%",
+              "49.1%",
+              "52.8%",
+              "58.1%",
+              "61.8%",
+              "66.0%",
+              "71.8%",
+              "77.6%",
+              "83.4%",
+              "89.8%",
+              "96.1%"
+            ]
+          },
+          {
+            "key": "강공격 피해",
+            "values": [
+              "100.3%",
+              "108.4%",
+              "116.6%",
+              "128.3%",
+              "136.4%",
+              "145.8%",
+              "158.6%",
+              "171.4%",
+              "184.2%",
+              "198.2%",
+              "212.2%"
+            ]
+          },
+          {
+            "key": "대포·근접 포격 피해",
+            "values": [
+              "229.2%",
+              "246.4%",
+              "263.6%",
+              "286.5%",
+              "303.7%",
+              "320.9%",
+              "343.8%",
+              "366.7%",
+              "389.6%",
+              "412.6%",
+              "435.5%"
+            ]
+          },
+          {
+            "key": "강공격 스태미나 소모",
+            "values": [
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0",
+              "20.0"
+            ]
+          },
+          {
+            "key": "번개 원소 피해 증가",
+            "values": [
+              "공격력의 24.32%",
+              "공격력의 26.14%",
+              "공격력의 27.97%",
+              "공격력의 30.40%",
+              "공격력의 32.22%",
+              "공격력의 34.05%",
+              "공격력의 36.48%",
+              "공격력의 38.91%",
+              "공격력의 41.34%",
+              "공격력의 43.78%",
+              "공격력의 46.21%"
+            ]
+          },
+          {
+            "key": "별 초전도 반응 피해 증가",
+            "values": [
+              "공격력의 72.96%",
+              "공격력의 78.43%",
+              "공격력의 83.90%",
+              "공격력의 91.20%",
+              "공격력의 96.67%",
+              "공격력의 102.14%",
+              "공격력의 109.44%",
+              "공격력의 116.74%",
+              "공격력의 124.03%",
+              "공격력의 131.33%",
+              "공격력의 138.62%"
+            ]
+          },
+          {
+            "key": "공격 지령 스택 수",
+            "values": [
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택",
+              "15스택"
+            ]
+          },
+          {
+            "key": "공격 지령 지속 시간",
+            "values": [
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초"
+            ]
+          },
+          {
+            "key": "낙하 기간 피해",
+            "values": [
+              "63.9%",
+              "69.1%",
+              "74.3%",
+              "81.8%",
+              "87.0%",
+              "92.9%",
+              "101.1%",
+              "109.3%",
+              "117.5%",
+              "126.4%",
+              "135.3%"
+            ]
+          },
+          {
+            "key": "저공/고공 추락 충격 피해",
+            "values": [
+              "127.8%/159.7%",
+              "138.2%/172.7%",
+              "148.6%/185.7%",
+              "163.5%/204.2%",
+              "173.9%/217.2%",
+              "185.8%/232.1%",
+              "202.2%/252.5%",
+              "218.5%/272.9%",
+              "234.9%/293.4%",
+              "252.7%/315.6%",
+              "270.5%/337.9%"
+            ]
+          }
+        ],
+        "materials": [
+          null,
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 12500
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11350,
+              "name": "「영광」의 가르침",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 동토 아래 깊이 묻힌 불씨다. 그 형상을 떠올릴 수 있다면 혹한에 맞설 용기를 얻게 된다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/c94fa99565adb9be8547fb85a65e2842_8755363111269713478.png",
+              "amount": 3
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11367,
+              "name": "환상의 요정 가루",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
+              "amount": 6
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 17500
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11351,
+              "name": "「영광」의 인도",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
+              "amount": 2
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11368,
+              "name": "환상의 요정 조각",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+              "amount": 3
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 25000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11351,
+              "name": "「영광」의 인도",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
+              "amount": 4
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11368,
+              "name": "환상의 요정 조각",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+              "amount": 4
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 30000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11351,
+              "name": "「영광」의 인도",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
+              "amount": 6
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11368,
+              "name": "환상의 요정 조각",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+              "amount": 6
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 37500
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11351,
+              "name": "「영광」의 인도",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
+              "amount": 9
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11368,
+              "name": "환상의 요정 조각",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
+              "amount": 9
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 120000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11352,
+              "name": "「영광」의 철학",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
+              "amount": 4
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11369,
+              "name": "환상의 요정 결정",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+              "amount": 4
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 10782,
+              "name": "거짓된 레진",
+              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
+              "amount": 1
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 260000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11352,
+              "name": "「영광」의 철학",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
+              "amount": 6
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11369,
+              "name": "환상의 요정 결정",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+              "amount": 6
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 10782,
+              "name": "거짓된 레진",
+              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
+              "amount": 1
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 450000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11352,
+              "name": "「영광」의 철학",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
+              "amount": 12
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11369,
+              "name": "환상의 요정 결정",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+              "amount": 9
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 10782,
+              "name": "거짓된 레진",
+              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
+              "amount": 2
+            }
+          ],
+          [
+            {
+              "type": "CustomEntry",
+              "epId": 757,
+              "name": "모라",
+              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
+              "amount": 700000
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11352,
+              "name": "「영광」의 철학",
+              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
+              "amount": 16
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 11369,
+              "name": "환상의 요정 결정",
+              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
+              "amount": 12
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 10782,
+              "name": "거짓된 레진",
+              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
+              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
+              "amount": 2
+            },
+            {
+              "type": "CustomEntry",
+              "epId": 900,
+              "name": "지식의 왕관",
+              "desc": "<p>특성을 올리는데 필요한 진귀한 소재.<br>먼 옛날, 지식을 전수하는데 사용한 의식용 도구이다. 오늘날에는 지혜가 언어와 책에 들어있으나, 「지식의 왕관」에 남아있는 힘과 지혜는 요즘 사람들도 위대한 진전을 이룰 수 있게 해준다</p>",
+              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Crown of Insight_icon.png",
+              "amount": 1
+            }
+          ]
+        ],
+        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/29cc878fd73cfd1fdb1586d8f2171c5e_7369508799131124463.gif"
       },
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/a7e72bb64a0b4b2de6b0f5ee420e6800_428413369746330387.png",
-        "name": "「집단 돌격의 대형」",
+        "title": "공세 방어·방패 돌격",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/473cd46f37e91d19a671721a881d9067_6186037873560723915.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 발동 후 18초 동안 주변에 있는 파티 내 모든 캐릭터의 원소 마스터리가 100pt 증가한다.\n또한, 번개 방패 보호막의 보호를 받고 있을 때 발레리의 <color=#ffd780>대포 에너지</color> 가 최대치에 도달한 상태에서 <color=#ffd780>대포 에너지</color> 획득 효과 발동 시, 효과가 번개 방패 보호막의 피해 흡수량을 증가시키는 것으로 전환된다. 초과된 <color=#ffd780>대포 에너지</color> 1pt마다 번개 방패 보호막의 피해 흡수량이 발레리 공격력의 8%만큼 증가하며, 해당 방식을 통해 초과된 <color=#ffd780>대포 에너지</color> 를 최대 20pt 전환할 수 있다"
+            "text": "방패를 들고 전방을 향해 대시해 <color=#ffacff>번개 원소 범위 피해</color> 를 주고, <color=#ffd780>대포 에너지</color> 를 40pt 획득하며 번개 방패 보호막을 펼친다.\n번개 방패 보호막의 피해 흡수량은 발레리의 공격력에 기반하며, <color=#ffacff>번개 원소 피해</color> 에 대해 250%의 흡수 효과가 있다\n「승리에는 시간과 신중함, 그리고 기회가 온 순간의 과감한 실행력이 필요하다」"
           }
-        ]
+        ],
+        "attributes": [
+          {
+            "key": "",
+            "values": [
+              "Lv.1",
+              "Lv.2",
+              "Lv.3",
+              "Lv.4",
+              "Lv.5",
+              "Lv.6",
+              "Lv.7",
+              "Lv.8",
+              "Lv.9",
+              "Lv.10",
+              "Lv.11",
+              "Lv.12",
+              "Lv.13"
+            ]
+          },
+          {
+            "key": "스킬 피해",
+            "values": [
+              "166.0%",
+              "178.5%",
+              "190.9%",
+              "207.5%",
+              "220.0%",
+              "232.4%",
+              "249.0%",
+              "265.6%",
+              "282.2%",
+              "298.8%",
+              "315.4%",
+              "332.0%",
+              "352.8%"
+            ]
+          },
+          {
+            "key": "보호막 흡수량",
+            "values": [
+              "공격력의 208.9%+1,310",
+              "공격력의 224.6%+1,441",
+              "공격력의 240.2%+1,583",
+              "공격력의 261.1%+1,735",
+              "공격력의 276.8%+1,899",
+              "공격력의 292.5%+2,074",
+              "공격력의 313.3%+2,259",
+              "공격력의 334.2%+2,456",
+              "공격력의 355.1%+2,663",
+              "공격력의 376.0%+2,881",
+              "공격력의 396.9%+3,111",
+              "공격력의 417.8%+3,351",
+              "공격력의 443.9%+3,602"
+            ]
+          },
+          {
+            "key": "보호막 지속시간",
+            "values": [
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초",
+              "18.0초"
+            ]
+          },
+          {
+            "key": "재사용 대기시간",
+            "values": [
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초",
+              "10.0초"
+            ]
+          }
+        ],
+        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/0327bf55b08e74b593f5f25d8c3bd22d_155348433733191853.gif"
       },
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/76a4a8ea32bbe9fdb4ea2480fb00d4a6_6174977861609231698.png",
-        "name": "「근접 전투의 각오」",
+        "title": "화력 집중·번개 포격",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/39f048d22a5981abf034d6978407f588_6998306127204458042.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "일반 공격 <color=#ffd780>근위 전술·검과 방패</color> 의 스킬 레벨+3\n최대 Lv.15까지 상승"
+            "text": "주변의 적에게 <color=#ffacff>번개 원소 범위 피해</color> 를 주고, 상공으로 <color=#ffd780>번개 확산탄</color> 을 발사한다. <color=#ffd780>번개 확산탄</color> 은 수많은 탄막으로 분산되어 지면으로 떨어지며, 주변의 적에게 <color=#ffacff>번개 원소 범위 피해</color> 를 준다\n「전투에 대한 흔들리지 않는 결의를 품고, 중갑을 두른 채 출전해 적군에게 죽음의 번개를 선사할 것이다」"
           }
-        ]
+        ],
+        "attributes": [
+          {
+            "key": "",
+            "values": [
+              "Lv.1",
+              "Lv.2",
+              "Lv.3",
+              "Lv.4",
+              "Lv.5",
+              "Lv.6",
+              "Lv.7",
+              "Lv.8",
+              "Lv.9",
+              "Lv.10",
+              "Lv.11",
+              "Lv.12",
+              "Lv.13",
+              ""
+            ]
+          },
+          {
+            "key": "스킬 피해",
+            "values": [
+              "135.1%",
+              "145.3%",
+              "155.4%",
+              "168.9%",
+              "179.0%",
+              "189.2%",
+              "202.7%",
+              "216.2%",
+              "229.7%",
+              "243.2%",
+              "256.7%",
+              "270.2%",
+              "287.1%",
+              ""
+            ]
+          },
+          {
+            "key": "번개 확산탄 피해",
+            "values": [
+              "31.5%",
+              "33.9%",
+              "36.2%",
+              "39.4%",
+              "41.8%",
+              "44.1%",
+              "47.3%",
+              "50.4%",
+              "53.6%",
+              "56.7%",
+              "59.9%",
+              "63%",
+              "67%",
+              ""
+            ]
+          },
+          {
+            "key": "지속 시간",
+            "values": [
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              "12.0초",
+              ""
+            ]
+          },
+          {
+            "key": "재사용 대기시간",
+            "values": [
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              "15.0초",
+              ""
+            ]
+          },
+          {
+            "key": "원소 에너지",
+            "values": [
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              "60",
+              ""
+            ]
+          }
+        ],
+        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/3ce39043350074a6470c3ccf78d7fe1f_7667934729913046037.gif"
       },
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/04470c315c9c0d818658bb45d461da18_5011201009571293352.png",
-        "name": "「희생 감내의 결의」",
+        "title": "이동 탄막 사격",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/2024943cdcccdbaa5cdf676198cf9544_2725072524040903067.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "<color=#ffd780>대포 에너지</color> 의 최대치가 30pt 증가하고, 획득 효율이 30% 증가한다.\n또한 돌파 특성 <color=#ffd780>이동 탄막 사격</color> 의 효과가 강화된다: 원소폭발을 발동할 때마다 해당 특성을 통해 최대 104pt의 <color=#ffd780>대포 에너지</color> 를 획득할 수 있다. 돌파 특성 <color=#ffd780>이동 탄막 사격</color> 을 해금해야 한다"
+            "text": "원소폭발 <color=#ffd780>화력 집중·번개 포격</color> 의 <color=#ffd780>번개 확산탄</color> 이 낙하하는 동안, 파티 내 주변에 있는 현재 필드 위 다른 캐릭터가 원소 타입이 <color=#ffacff>번개 원소</color> 인 공격으로 적 명중 시 발레리가 <color=#ffd780>대포 에너지</color> 를 5pt 획득한다. 원소폭발을 발동할 때마다 해당 방식을 통해 <color=#ffd780>대포 에너지</color> 를 최대 80pt 획득할 수 있다"
           }
-        ]
+        ],
+        "attributes": null
       },
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/473cd46f37e91d19a671721a881d9067_8353505727842590090.png",
-        "name": "「분할 섬멸의 전술」",
+        "title": "방어선 돌파",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/7146b1a0d5f534b40f6df44199d295da_3850693213155019850.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "원소전투 스킬 <color=#ffd780>공세 방어·방패 돌격</color> 의 스킬 레벨+3\n최대 Lv.15까지 상승"
+            "text": "<color=#ffd780>공격 지령</color> 이 강화된다: 특수 강공격 <color=#ffd780>대포·근접 포격</color> 발동 시 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 추가로 증가한다. 발레리가:\n· <color=#ffd780>섬광·별 초전도</color> 상태인 경우: 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.9%에 해당한다.\n· <color=#ffd780>섬광·별 초전도</color> 상태가 아닌 경우: 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.3%에 해당한다"
           }
-        ]
+        ],
+        "attributes": null
       },
       {
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/1d42b060dc799c3efcd08ce5bb544025_6801458412120026314.png",
-        "name": "「적진 돌파의 기세」",
+        "title": "극지 적응력",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d459a04869441c2a595df3dda1ed620d_8925505394936657354.png",
         "desc": [
           {
             "type": "RichText",
-            "text": "특수 강공격 <color=#ffd780>대포·근접 포격</color> 과 원소폭발 <color=#ffd780>화력 집중·번개 포격</color> 의 <color=#ffd780>번개 확산탄</color> 이 강화된다: 주는 피해가 100% 증가하고, 적에게 명중한 후 7초 동안 적이 받는 <color=#ffacff>번개 원소 피해</color> 의 치명타 확률이 10% 증가한다. 만약 받는 <color=#ffacff>번개 원소 피해</color> 가 별 초전도 반응 피해일 경우, 해당 피해의 치명타 피해도 40% 증가한다"
+            "text": "<color=#ffd780>극지의 별영역</color> 내에 있을 때, 발레리가 <color=#ffd780>섬광·별 초전도</color> 상태에 진입한다"
           }
-        ]
-      }
-    ],
-    "videoCollection": [
-      {
-        "title": "7.2 버전 이벤트 기원 알림 #원신 #원신스네즈나야",
-        "url": "https://youtu.be/_a7D4CNW1bQ?si=VkurFWqZe_sYMnmZ",
-        "coverUrl": "https://i.ytimg.com/vi/_a7D4CNW1bQ/maxresdefault.jpg",
-        "duration": 31
+        ],
+        "attributes": null
       },
       {
-        "title": "발레리‧천둥 요새 #원신 #발레리",
-        "url": "https://youtu.be/oZk41u-_3Wg?si=ReZcUQjDCxeHYVLh",
-        "coverUrl": "https://i.ytimg.com/vi/oZk41u-_3Wg/maxresdefault.jpg",
-        "duration": 15
-      },
-      {
-        "title": "원신 | 7.0 버전 PV: 「신이 사랑하지 않은 설국」",
-        "url": "https://youtu.be/8PmfGC0FbYc?si=7eVqQrSFMYuXtIJo",
-        "coverUrl": "https://i.ytimg.com/vi/8PmfGC0FbYc/maxresdefault.jpg",
-        "duration": 284
-      },
-      {
-        "title": "원신 | 미탸 캐릭터 PV-「조그만 잔재주」",
-        "url": "https://youtu.be/rFCCkJuqr_Y?si=FIqUhRdZEdbp1_QZ",
-        "coverUrl": "https://i.ytimg.com/vi/rFCCkJuqr_Y/maxresdefault.jpg",
-        "duration": 170
-      },
-      {
-        "title": "원신 | 애니메이션 컷신-「『죽음』은 늘 제멋대로이니」",
-        "url": "https://youtu.be/4LbKrQsWU4E?si=i5d7cA89PSyzIjRm",
-        "coverUrl": "https://i.ytimg.com/vi/4LbKrQsWU4E/maxresdefault.jpg",
-        "duration": 193
-      },
-      {
-        "title": "원신 | 애니메이션 컷신-「엇갈린 삶과 죽음의 흐름」",
-        "url": "https://youtu.be/IJk9dNAX6II?si=elUba3AVAljKhiKB",
-        "coverUrl": "https://i.ytimg.com/vi/IJk9dNAX6II/maxresdefault.jpg",
-        "duration": 284
-      },
-      {
-        "title": "원신 | 초월 PV——「몰아치는 눈보라」",
-        "url": "https://youtu.be/QSZr0n2MU1k?si=gfD8ZhNJtzIXglUF",
-        "coverUrl": "https://i.ytimg.com/vi/QSZr0n2MU1k/maxresdefault.jpg",
-        "duration": 315
-      },
-      {
-        "title": "천둥 요새·발레리 | 빈틈없는 수호 #원신스네즈나야 #발레리",
-        "url": "https://youtu.be/Kpw9o11YwSg?si=SFeEYG7lVZIF6tq5",
-        "coverUrl": "https://i.ytimg.com/vi/Kpw9o11YwSg/maxresdefault.jpg",
-        "duration": 12
+        "title": "설원 작전 정보",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d219d0b41dab3dd1f60ab2416c380377_5456745298780472850.png",
+        "desc": [
+          {
+            "type": "RichText",
+            "text": "스네즈나야(노드크라이 제외)에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다"
+          }
+        ],
+        "attributes": null
       }
     ],
     "baseInfo": [
@@ -2011,672 +3451,6 @@
           {
             "type": "RichText",
             "text": "불곰자리"
-          }
-        ]
-      }
-    ],
-    "ascension": [
-      {
-        "key": "Lv.1",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "-",
-              "839"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "-",
-              "21"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "-",
-              "59"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "-",
-              "0.0%"
-            ]
-          }
-        ]
-      },
-      {
-        "key": "Lv.20",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "2,155",
-              "2,782"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "55",
-              "71"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "151",
-              "195"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "0.0%",
-              "0.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 20000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 905,
-            "name": "승리의 자수정 가루",
-            "desc": "캐릭터 돌파 소재",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Sliver_icon.png",
-            "amount": 1
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 3
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11367,
-            "name": "환상의 요정 가루",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
-            "amount": 3
-          }
-        ]
-      },
-      {
-        "key": "Lv.40",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "4,167",
-              "4,612"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "106",
-              "117"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "293",
-              "324"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "0.0%",
-              "6.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 40000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 904,
-            "name": "승리의 자수정 조각",
-            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Fragment_icon.png",
-            "amount": 3
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11366,
-            "name": "키메라의 꽁지깃",
-            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
-            "amount": 2
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 10
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11367,
-            "name": "환상의 요정 가루",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
-            "amount": 15
-          }
-        ]
-      },
-      {
-        "key": "Lv.50",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "5,305",
-              "5,898"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "135",
-              "150"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "373",
-              "414"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "6.0%",
-              "12.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 60000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 904,
-            "name": "승리의 자수정 조각",
-            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Fragment_icon.png",
-            "amount": 6
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11366,
-            "name": "키메라의 꽁지깃",
-            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
-            "amount": 4
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 20
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11368,
-            "name": "환상의 요정 조각",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-            "amount": 12
-          }
-        ]
-      },
-      {
-        "key": "Lv.60",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "6,591",
-              "7,037"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "168",
-              "179"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "463",
-              "494"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "12.0%",
-              "12.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 80000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 903,
-            "name": "승리의 자수정 덩이",
-            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Chunk_icon.png",
-            "amount": 3
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11366,
-            "name": "키메라의 꽁지깃",
-            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
-            "amount": 8
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 30
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11368,
-            "name": "환상의 요정 조각",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-            "amount": 18
-          }
-        ]
-      },
-      {
-        "key": "Lv.70",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "7,729",
-              "8,174"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "197",
-              "208"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "543",
-              "574"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "12.0%",
-              "18.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 100000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 903,
-            "name": "승리의 자수정 덩이",
-            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Chunk_icon.png",
-            "amount": 6
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11366,
-            "name": "키메라의 꽁지깃",
-            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
-            "amount": 12
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 45
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11369,
-            "name": "환상의 요정 결정",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-            "amount": 12
-          }
-        ]
-      },
-      {
-        "key": "Lv.80",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "8,867",
-              "9,312"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "226",
-              "237"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "623",
-              "654"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "18.0%",
-              "24.0%"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 757,
-            "name": "모라",
-            "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-            "amount": 120000
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 902,
-            "name": "승리의 자수정",
-            "desc": "캐릭터 돌파 소재.<br/>「이 몸은 세상에서 가장 뛰어나고 존귀하나니」<br/>「천하의 권력은 내가 쥐어야 할 것이다」<br/>「내 백성들에게 꿈을 약속한 적 있다. 바로 천년만년 변하지 않는 『영원』이다」",
-            "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Vajrada Amethyst Gemstone_icon.png",
-            "amount": 6
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11366,
-            "name": "키메라의 꽁지깃",
-            "desc": "강력한 키메라의 꼬리깃.<br>창조된 키메라가 비참하게 버려지지 않으려면 스스로 자신의 운명을 찾아야 할지도 모른다. 이 키메라를 창조한 자는 이런 생각에서 자신의 작품에 날개를 달아 주곤 했다. 하지만 세상에는 날개를 지닌 생명체가 많아도, 진정으로 자유롭게 나는 법을 깨우친 존재는 극히 일부에 불과하다. 어쩌면 이것이 이른바 「운명의 조화」일지도 모른다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/b60c375346ad69d8e99febbefd2df98c_7902914487881264973.png",
-            "amount": 20
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 13631,
-            "name": "요정쑥",
-            "desc": "테플로 오아시스에서 자라는 신비한 쑥. 땅속의 광물을 흡수해 잎사귀 표면까지 수정석과 유사한 물질로 덮여 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/56c198e05a1eed7dd63b8f71d5cfd09c_6750128814474166236.png",
-            "amount": 60
-          },
-          {
-            "type": "CustomEntry",
-            "epId": 11369,
-            "name": "환상의 요정 결정",
-            "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-            "amount": 24
-          }
-        ]
-      },
-      {
-        "key": "Lv.90",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "10,005",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "255",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "703",
-              "-"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "24.0%",
-              "-"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 8629,
-            "name": "주인 없는 운명의 별",
-            "desc": "상한 돌파에 필요한 진귀한 소재.<br>아직 운명의 일부가 되지 못한 주인 없는 운명의 별은, 다시 세상의 노래 속으로 엮어줄 목소리를 기다리고 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/10/fcf6bd2c27541ac741517bba5de4c843_2133123372902285424.png",
-            "amount": 1
-          }
-        ]
-      },
-      {
-        "key": "Lv.95",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "10,351",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "287",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "727",
-              "-"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "24.0%",
-              "-"
-            ]
-          }
-        ],
-        "materials": [
-          {
-            "type": "CustomEntry",
-            "epId": 8629,
-            "name": "주인 없는 운명의 별",
-            "desc": "상한 돌파에 필요한 진귀한 소재.<br>아직 운명의 일부가 되지 못한 주인 없는 운명의 별은, 다시 세상의 노래 속으로 엮어줄 목소리를 기다리고 있다",
-            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/10/fcf6bd2c27541ac741517bba5de4c843_2133123372902285424.png",
-            "amount": 2
-          }
-        ]
-      },
-      {
-        "key": "Lv.100",
-        "combatStats": [
-          {
-            "key": "",
-            "values": [
-              "돌파 전",
-              "돌파 후"
-            ]
-          },
-          {
-            "key": "기초 HP",
-            "values": [
-              "10,697",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 공격력",
-            "values": [
-              "320",
-              "-"
-            ]
-          },
-          {
-            "key": "기초 방어력",
-            "values": [
-              "752",
-              "-"
-            ]
-          },
-          {
-            "key": "공격력",
-            "values": [
-              "24.0%",
-              "-"
-            ]
           }
         ]
       }
@@ -3941,780 +4715,6 @@
         "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/04/14/181512822/3a0e36ba84c6abaddda7e8e713f6e345_6184582923516398101.png",
         "displayStyle": "card",
         "menuId": 10
-      }
-    ],
-    "talent": [
-      {
-        "title": "근위 전술·검과 방패",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/76a4a8ea32bbe9fdb4ea2480fb00d4a6_4985494531554622278.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "<color=#ffd780>일반 공격</color>\n검으로 최대 3번 공격한다.\n<color=#ffd780>강공격</color>\n일정 스태미나를 소모해 전방으로 도약하고 지면을 내리쳐 주변의 적에게 물리 피해를 준다.\n발레리가 최소 40pt 이상의 <color=#ffd780>대포 에너지</color> 보유 시, 모든 <color=#ffd780>대포 에너지</color> 를 소모해 특수 강공격 <color=#ffd780>대포·근접 포격</color> 을 발동한다.\n<color=#ffd780>낙하 공격</color>\n공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다"
-          }
-        ],
-        "attributes": [
-          {
-            "key": "",
-            "values": [
-              "Lv.1",
-              "Lv.2",
-              "Lv.3",
-              "Lv.4",
-              "Lv.5",
-              "Lv.6",
-              "Lv.7",
-              "Lv.8",
-              "Lv.9",
-              "Lv.10",
-              "Lv.11"
-            ]
-          },
-          {
-            "key": "1단 공격 피해",
-            "values": [
-              "32.5%",
-              "35.1%",
-              "37.8%",
-              "41.5%",
-              "44.2%",
-              "47.2%",
-              "51.4%",
-              "55.5%",
-              "59.7%",
-              "64.2%",
-              "68.7%"
-            ]
-          },
-          {
-            "key": "2단 공격 피해",
-            "values": [
-              "29.3%",
-              "31.7%",
-              "34.1%",
-              "37.5%",
-              "39.9%",
-              "42.6%",
-              "46.4%",
-              "50.1%",
-              "53.9%",
-              "58.0%",
-              "62.1%"
-            ]
-          },
-          {
-            "key": "3단 공격 피해",
-            "values": [
-              "45.4%",
-              "49.1%",
-              "52.8%",
-              "58.1%",
-              "61.8%",
-              "66.0%",
-              "71.8%",
-              "77.6%",
-              "83.4%",
-              "89.8%",
-              "96.1%"
-            ]
-          },
-          {
-            "key": "강공격 피해",
-            "values": [
-              "100.3%",
-              "108.4%",
-              "116.6%",
-              "128.3%",
-              "136.4%",
-              "145.8%",
-              "158.6%",
-              "171.4%",
-              "184.2%",
-              "198.2%",
-              "212.2%"
-            ]
-          },
-          {
-            "key": "대포·근접 포격 피해",
-            "values": [
-              "229.2%",
-              "246.4%",
-              "263.6%",
-              "286.5%",
-              "303.7%",
-              "320.9%",
-              "343.8%",
-              "366.7%",
-              "389.6%",
-              "412.6%",
-              "435.5%"
-            ]
-          },
-          {
-            "key": "강공격 스태미나 소모",
-            "values": [
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0",
-              "20.0"
-            ]
-          },
-          {
-            "key": "번개 원소 피해 증가",
-            "values": [
-              "공격력의 24.32%",
-              "공격력의 26.14%",
-              "공격력의 27.97%",
-              "공격력의 30.40%",
-              "공격력의 32.22%",
-              "공격력의 34.05%",
-              "공격력의 36.48%",
-              "공격력의 38.91%",
-              "공격력의 41.34%",
-              "공격력의 43.78%",
-              "공격력의 46.21%"
-            ]
-          },
-          {
-            "key": "별 초전도 반응 피해 증가",
-            "values": [
-              "공격력의 72.96%",
-              "공격력의 78.43%",
-              "공격력의 83.90%",
-              "공격력의 91.20%",
-              "공격력의 96.67%",
-              "공격력의 102.14%",
-              "공격력의 109.44%",
-              "공격력의 116.74%",
-              "공격력의 124.03%",
-              "공격력의 131.33%",
-              "공격력의 138.62%"
-            ]
-          },
-          {
-            "key": "공격 지령 스택 수",
-            "values": [
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택",
-              "15스택"
-            ]
-          },
-          {
-            "key": "공격 지령 지속 시간",
-            "values": [
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초"
-            ]
-          },
-          {
-            "key": "낙하 기간 피해",
-            "values": [
-              "63.9%",
-              "69.1%",
-              "74.3%",
-              "81.8%",
-              "87.0%",
-              "92.9%",
-              "101.1%",
-              "109.3%",
-              "117.5%",
-              "126.4%",
-              "135.3%"
-            ]
-          },
-          {
-            "key": "저공/고공 추락 충격 피해",
-            "values": [
-              "127.8%/159.7%",
-              "138.2%/172.7%",
-              "148.6%/185.7%",
-              "163.5%/204.2%",
-              "173.9%/217.2%",
-              "185.8%/232.1%",
-              "202.2%/252.5%",
-              "218.5%/272.9%",
-              "234.9%/293.4%",
-              "252.7%/315.6%",
-              "270.5%/337.9%"
-            ]
-          }
-        ],
-        "materials": [
-          null,
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 12500
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11350,
-              "name": "「영광」의 가르침",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 동토 아래 깊이 묻힌 불씨다. 그 형상을 떠올릴 수 있다면 혹한에 맞설 용기를 얻게 된다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/c94fa99565adb9be8547fb85a65e2842_8755363111269713478.png",
-              "amount": 3
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11367,
-              "name": "환상의 요정 가루",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각의 가루. 몸에서 떨어지는 순간 색을 잃어, 마치 나방의 비늘 가루처럼 보인다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/f40a5d556ed9f11183adf48ec7d717a6_7875184368955800426.png",
-              "amount": 6
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 17500
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11351,
-              "name": "「영광」의 인도",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
-              "amount": 2
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11368,
-              "name": "환상의 요정 조각",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-              "amount": 3
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 25000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11351,
-              "name": "「영광」의 인도",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
-              "amount": 4
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11368,
-              "name": "환상의 요정 조각",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-              "amount": 4
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 30000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11351,
-              "name": "「영광」의 인도",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
-              "amount": 6
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11368,
-              "name": "환상의 요정 조각",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-              "amount": 6
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 37500
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11351,
-              "name": "「영광」의 인도",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음의 국토의 신앙이다.<br>영광은 긴 밤을 밝히는 불씨다. 설원을 건너는 사람들은 그 불씨를 바라보며 나아간다. 눈보라가 걷히고 여명이 밝아 오면 자신이 걸어온 길이 옳았음이 드러나리라 믿으며",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/fbf68c58f5809c630bf5209f41ccffbc_8595325695162618407.png",
-              "amount": 9
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11368,
-              "name": "환상의 요정 조각",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정 조각. 지금은 속이 텅 비었지만, 한때 그 안에 깃들었던 독특한 힘의 흔적은 여전히 남아 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3991251befea9976c9edbc4681cc6b84_2044984016599853866.png",
-              "amount": 9
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 120000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11352,
-              "name": "「영광」의 철학",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
-              "amount": 4
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11369,
-              "name": "환상의 요정 결정",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-              "amount": 4
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 10782,
-              "name": "거짓된 레진",
-              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
-              "amount": 1
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 260000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11352,
-              "name": "「영광」의 철학",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
-              "amount": 6
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11369,
-              "name": "환상의 요정 결정",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-              "amount": 6
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 10782,
-              "name": "거짓된 레진",
-              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
-              "amount": 1
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 450000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11352,
-              "name": "「영광」의 철학",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
-              "amount": 12
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11369,
-              "name": "환상의 요정 결정",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-              "amount": 9
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 10782,
-              "name": "거짓된 레진",
-              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
-              "amount": 2
-            }
-          ],
-          [
-            {
-              "type": "CustomEntry",
-              "epId": 757,
-              "name": "모라",
-              "desc": "티바트 대륙 공용 화폐. 세계 공용어나 마찬가지로 누구나 다 알아볼 수 있는 귀금속이다",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Mora_icon.png",
-              "amount": 700000
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11352,
-              "name": "「영광」의 철학",
-              "desc": "특성 육성 소재.<br>「영광」은 얼음 국토의 신앙이다.<br>영광은 횃불대 위에서 꺼지지 않는 불꽃이며, 이제는 눈보라의 나라와 운명을 함께한다. 그 불꽃은 사람들의 숭고한 열정을 일깨우고, 사람들은 불꽃이 영원히 타오르도록 기꺼이 자신의 모든 것을 바친다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/66c1c72ecd2b74edbd35552cc65d13b0_6671100924788984926.png",
-              "amount": 16
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 11369,
-              "name": "환상의 요정 결정",
-              "desc": "스네즈나야 요정이 전투 후 남긴 잔해.<br>요정의 신체 표면에서 자라난 결정. 표면에 결정이 많을수록 더 강한 힘을 사용할 수 있다고 한다. 다만 그 힘이 요정의 체내에서 비롯되어 결정을 통해 발산되는 것인지, 아니면 결정 자체에 깃들어 있는지는 밝혀지지 않았다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/adbcec28f47e25dd44f9976e9eee43b0_1217602759173372935.png",
-              "amount": 12
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 10782,
-              "name": "거짓된 레진",
-              "desc": "세계수에 숨어 있던 이단아를 물리치고 파괴된 지맥 깊은 곳에서 얻은 레진.<br>본디 이 세계를 구성하는 수많은 아름다운 기억을 담고 있어야 할 결정체지만, 지금은 이 세상에 속하지 않는 망상과 악의로 가득 차 있다",
-              "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/15/f59452c2c38db4ecc7f8c98f0c1f462b_5805450641328677635.png",
-              "amount": 2
-            },
-            {
-              "type": "CustomEntry",
-              "epId": 900,
-              "name": "지식의 왕관",
-              "desc": "<p>특성을 올리는데 필요한 진귀한 소재.<br>먼 옛날, 지식을 전수하는데 사용한 의식용 도구이다. 오늘날에는 지혜가 언어와 책에 들어있으나, 「지식의 왕관」에 남아있는 힘과 지혜는 요즘 사람들도 위대한 진전을 이룰 수 있게 해준다</p>",
-              "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/object/Crown of Insight_icon.png",
-              "amount": 1
-            }
-          ]
-        ],
-        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/29cc878fd73cfd1fdb1586d8f2171c5e_7369508799131124463.gif"
-      },
-      {
-        "title": "공세 방어·방패 돌격",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/473cd46f37e91d19a671721a881d9067_6186037873560723915.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "방패를 들고 전방을 향해 대시해 <color=#ffacff>번개 원소 범위 피해</color> 를 주고, <color=#ffd780>대포 에너지</color> 를 40pt 획득하며 번개 방패 보호막을 펼친다.\n번개 방패 보호막의 피해 흡수량은 발레리의 공격력에 기반하며, <color=#ffacff>번개 원소 피해</color> 에 대해 250%의 흡수 효과가 있다\n「승리에는 시간과 신중함, 그리고 기회가 온 순간의 과감한 실행력이 필요하다」"
-          }
-        ],
-        "attributes": [
-          {
-            "key": "",
-            "values": [
-              "Lv.1",
-              "Lv.2",
-              "Lv.3",
-              "Lv.4",
-              "Lv.5",
-              "Lv.6",
-              "Lv.7",
-              "Lv.8",
-              "Lv.9",
-              "Lv.10",
-              "Lv.11",
-              "Lv.12",
-              "Lv.13"
-            ]
-          },
-          {
-            "key": "스킬 피해",
-            "values": [
-              "166.0%",
-              "178.5%",
-              "190.9%",
-              "207.5%",
-              "220.0%",
-              "232.4%",
-              "249.0%",
-              "265.6%",
-              "282.2%",
-              "298.8%",
-              "315.4%",
-              "332.0%",
-              "352.8%"
-            ]
-          },
-          {
-            "key": "보호막 흡수량",
-            "values": [
-              "공격력의 208.9%+1,310",
-              "공격력의 224.6%+1,441",
-              "공격력의 240.2%+1,583",
-              "공격력의 261.1%+1,735",
-              "공격력의 276.8%+1,899",
-              "공격력의 292.5%+2,074",
-              "공격력의 313.3%+2,259",
-              "공격력의 334.2%+2,456",
-              "공격력의 355.1%+2,663",
-              "공격력의 376.0%+2,881",
-              "공격력의 396.9%+3,111",
-              "공격력의 417.8%+3,351",
-              "공격력의 443.9%+3,602"
-            ]
-          },
-          {
-            "key": "보호막 지속시간",
-            "values": [
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초",
-              "18.0초"
-            ]
-          },
-          {
-            "key": "재사용 대기시간",
-            "values": [
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초",
-              "10.0초"
-            ]
-          }
-        ],
-        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/0327bf55b08e74b593f5f25d8c3bd22d_155348433733191853.gif"
-      },
-      {
-        "title": "화력 집중·번개 포격",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/39f048d22a5981abf034d6978407f588_6998306127204458042.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "주변의 적에게 <color=#ffacff>번개 원소 범위 피해</color> 를 주고, 상공으로 <color=#ffd780>번개 확산탄</color> 을 발사한다. <color=#ffd780>번개 확산탄</color> 은 수많은 탄막으로 분산되어 지면으로 떨어지며, 주변의 적에게 <color=#ffacff>번개 원소 범위 피해</color> 를 준다\n「전투에 대한 흔들리지 않는 결의를 품고, 중갑을 두른 채 출전해 적군에게 죽음의 번개를 선사할 것이다」"
-          }
-        ],
-        "attributes": [
-          {
-            "key": "",
-            "values": [
-              "Lv.1",
-              "Lv.2",
-              "Lv.3",
-              "Lv.4",
-              "Lv.5",
-              "Lv.6",
-              "Lv.7",
-              "Lv.8",
-              "Lv.9",
-              "Lv.10",
-              "Lv.11",
-              "Lv.12",
-              "Lv.13",
-              ""
-            ]
-          },
-          {
-            "key": "스킬 피해",
-            "values": [
-              "135.1%",
-              "145.3%",
-              "155.4%",
-              "168.9%",
-              "179.0%",
-              "189.2%",
-              "202.7%",
-              "216.2%",
-              "229.7%",
-              "243.2%",
-              "256.7%",
-              "270.2%",
-              "287.1%",
-              ""
-            ]
-          },
-          {
-            "key": "번개 확산탄 피해",
-            "values": [
-              "31.5%",
-              "33.9%",
-              "36.2%",
-              "39.4%",
-              "41.8%",
-              "44.1%",
-              "47.3%",
-              "50.4%",
-              "53.6%",
-              "56.7%",
-              "59.9%",
-              "63%",
-              "67%",
-              ""
-            ]
-          },
-          {
-            "key": "지속 시간",
-            "values": [
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              "12.0초",
-              ""
-            ]
-          },
-          {
-            "key": "재사용 대기시간",
-            "values": [
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              "15.0초",
-              ""
-            ]
-          },
-          {
-            "key": "원소 에너지",
-            "values": [
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              "60",
-              ""
-            ]
-          }
-        ],
-        "talentImg": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/3ce39043350074a6470c3ccf78d7fe1f_7667934729913046037.gif"
-      },
-      {
-        "title": "이동 탄막 사격",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/2024943cdcccdbaa5cdf676198cf9544_2725072524040903067.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "원소폭발 <color=#ffd780>화력 집중·번개 포격</color> 의 <color=#ffd780>번개 확산탄</color> 이 낙하하는 동안, 파티 내 주변에 있는 현재 필드 위 다른 캐릭터가 원소 타입이 <color=#ffacff>번개 원소</color> 인 공격으로 적 명중 시 발레리가 <color=#ffd780>대포 에너지</color> 를 5pt 획득한다. 원소폭발을 발동할 때마다 해당 방식을 통해 <color=#ffd780>대포 에너지</color> 를 최대 80pt 획득할 수 있다"
-          }
-        ],
-        "attributes": null
-      },
-      {
-        "title": "방어선 돌파",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/7146b1a0d5f534b40f6df44199d295da_3850693213155019850.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "<color=#ffd780>공격 지령</color> 이 강화된다: 특수 강공격 <color=#ffd780>대포·근접 포격</color> 발동 시 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 추가로 증가한다. 발레리가:\n· <color=#ffd780>섬광·별 초전도</color> 상태인 경우: 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.9%에 해당한다.\n· <color=#ffd780>섬광·별 초전도</color> 상태가 아닌 경우: 소모한 <color=#ffd780>대포 에너지</color> 1pt마다 <color=#ffd780>공격 지령</color> 의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.3%에 해당한다"
-          }
-        ],
-        "attributes": null
-      },
-      {
-        "title": "극지 적응력",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d459a04869441c2a595df3dda1ed620d_8925505394936657354.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "<color=#ffd780>극지의 별영역</color> 내에 있을 때, 발레리가 <color=#ffd780>섬광·별 초전도</color> 상태에 진입한다"
-          }
-        ],
-        "attributes": null
-      },
-      {
-        "title": "설원 작전 정보",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/d219d0b41dab3dd1f60ab2416c380377_5456745298780472850.png",
-        "desc": [
-          {
-            "type": "RichText",
-            "text": "스네즈나야(노드크라이 제외)에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다"
-          }
-        ],
-        "attributes": null
       }
     ]
   }
