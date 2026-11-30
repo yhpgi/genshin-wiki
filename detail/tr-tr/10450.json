@@ -1,0 +1,1201 @@
+{
+  "epId": 10450,
+  "name": "Ay Tepkimeleri",
+  "desc": "<p>Ay Tepkimeleri, Element Tepkimelerine benzer şekilde çalışır. İkisi de elementlerin bir araya gelmesiyle oluşur. Ancak Ay Tepkimeleri, ilgili Element Tepkimelerini desteklemek veya yerini almak için daha belirli şartlar gerektirir. Her bir Ay Tepkimesinin kendine özel Dahili Bekleme Süresi (ICD) vardır. Ancak element uygulaması, standart Element Tepkimelerinde geçerli olan Element Ölçme Teorisi kurallarına tabidir.</p>",
+  "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/11/24/161821246/48a42573a047430dc750c3170811b465_3415738470884788495.png",
+  "menuId": 14,
+  "menuName": "Eğitim",
+  "version": 1795456661,
+  "components": {
+    "customize": [
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Genel Bakış",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Ineffa'nın 5.8 sürümde ve Nod-Krai'nin Luna I sürümde tanıtılmasıyla birlikte Ay Tepkimeleri de tanıtıldı. Ay Tepkimeleri, elementlerden ziyade daha kadim ve daha saf bir enerji ile ilişkilidir.\nSavaş sırasında Ay tepkimelerinin hasar sayıları, hafif eğik ve gümüş renkli tabana sahip olmasıyla ayırt edilebilir.\nElement Tepkilerine benzer şekilde, tetikleyici karakter(ler)in seviyesine ve Element Ustalığına göre güçlenir ama genel Hasar Bonusu ve Element Hasar Bonusundan (örn. Furina'nın veya Kadeh yadigar setinin sağladığı Hasar Bonusları) yararlanamazlar. Buna karşılık, Element Tepkimelerinin aksine, kritik vuruş yapabilirler.\nOyunda üç tür Ay Tepkimesi vardır: Ay Yüklü, Ay Çiçeklenmesi ve Ay Kristalleşmesi. Her biri, gerekli Ay Çarkı karakteri partide olduğunda sırayla Elektrik Yüklü, Çiçeklenme ve Kristalleşme Dönüşümsel Tepkimelerinin yerini alır ve güçlendirir. Ay Yüklü, çalışma mantığını değiştirmez, Elektrik Yüklü yerine Ay Yüklü hasarı verir; Ay Çiçeklenmesi, Doğa Çekirdeklerinin davranışını değiştirmeden belirli yetenek ve saldırıların Ay Çiçeklenmesi hasarı vurmasını sağlar; Ay Kristalleşmesi ise Kristalleşme Parçaları yerine Ay Akıntısı üretir ama yine de ilgili etkileri tetiklemesi amacıyla bir tane Kristalleşme Parçası üretilmiş sayılır."
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Ay Yüklü",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Yüklü, Elektrik Yüklü tepkimesinin yerini alır. Tetiklendiğinde, hem Elektrik hem de Su elementi tarafından etkilenen düşmanların üzerinde Şimşek Bulutları oluşturur.\nBu bulutlar her 2 saniyede bir yıldırım çarpar. Düşman, her iki elementin de etkisinde olmadan 4 saniye geçirirse bulutlar kaybolur.\nTepkimenin hasar, tepkimeye dahil olan her karakterin istatistiklerine göre hesaplanır. Ancak; herkesin hasar çarpanları, katkılarına bağlı olarak, eşit olmayacak şekilde ağırlıklandırılır. herkesin hasar değeri tek tek hesaplandıktan sonra; en yüksek hasarın kendisi, ikinci en yüksek hasarın yarısı, üçüncü ve dördüncünün de on ikide biri eklenir. Bir karakterin Şimşek Bulutu hasarına dahiliyeti, elementinin son 5 saniye içerisinde uygulanıp uygulanmadığına bağlıdır."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Şimşek Bulutu Nihai Ay Yüklü Hasarı =</color>\n<color=#ffffffd9>= En Yüksek Hasar + (1/2 × 2'nci) + (1/12 × 3'üncü) + (1/12 × 4'üncü)</color>\n<color=#ffffffd9>Bireysel Ay Yüklü Hasarı =</color>\n<color=#ffffffd9>= 180% × Karakter Sv. Çarpanı× (1 + Temel Bonus %) ×</color>\n<color=#ffffffd9>× (1 + Element Ustalığı Bonusu + Ay Yüklü Bonusu %) ×</color>\n<color=#ffffffd9>× Düşman Elektrik Direnci Çarpanı × (100% + [Kritik Hasar])</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Şimşek Bulutu hasarına ek olarak bir de Doğrudan Ay Yüklü hasarı vardır.\nBu versiyon daha büyük bir Tepkime Çarpanına sahiptir ve Karakter Sv. Çarpanı yerine belirli yeteneklerde tanımlı olan Nitelikler tarafından tetiklenir."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Doğrudan Ay Yüklü Hasarı =</color>\n<color=#ffffffd9>= 300% × Nitelik × (1 + Temel Bonus %) ×</color>\n<color=#ffffffd9>× (1 + Element Ustalığı Bonusu + Ay Yüklü Bonusu %) ×</color>\n<color=#ffffffd9>× Düşman Elektrik Direnci Çarpanı × (100% + [Kritik Hasar])</color>\n<color=#ffffffd9>Doğrudan Ay Yüklü Hasarı Nitelikleri</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "Farklı uluslara ait mekanik parçalar birleştirilerek yapılmış çok amaçlı bir robot. Göğsündeki Kaynak Çekirdeği adeta yıllara meydan okuyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Yükseltme Pasifi</color>\n<color=#ffd780>Birgitta</color> Elektrik Akımı saldırıları yaptığında yakında Ay Yüklü tepkimeleri ile oluşan şimşek bulutları varsa ek bir saldırı daha yapar ve Ineffa'nın Saldırısının %65'i kadar <color=#ffacff>Elektrik Alan Hasarı</color> verir. Bu Hasar, Ay Yüklü Hasarı sayılır.\n<color=#ffffffd9>İkinci Takımyıldızı</color>\n<color=#ffd780>Üstün Talimat: İmha Edici kasırga</color> Element Patlaması düşmanlara isabet ettikten sonra düşmanlardan birine Ceza Hükmü durumu uygular: Kısa bir beklemenin ardından veya düşman yenildiğinde yakındaki düşmanlar, Ineffa'nın Saldırısının %300'ü kadar <color=#ffacff>Elektrik Alan Hasarı</color> alır. Bu Hasar, Ay Yüklü Hasarı sayılır.\n<color=#ffffffd9>Altıncı Takımyıldızı</color>\nIneffa, Taşıyıcı Akış Kompoziti etkisi altındayken yakındaki şimşek bulutları yıldırımlar attığında, aktif karakterin çevresindeki düşmanlara Saldırısının %135'i kadar <color=#ffacff>Elektrik Alan Hasarı</color> verir. Bu Hasar, Ay Yüklü Hasarı sayılır. Bu etki her 3,5 saniyede bir tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "Kuzeydeki bir adanın deniz fenerini ve mezarlığını gözeten Nod-Krailı bir Işık Muhafızı. Oldukça esrarengiz, kültürlü ve nazik bir beyefendi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/26/4ac47a285a0abaada08f3216bdd22b0e_7846853832529267058.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Patlaması</color>\nFlins lambasının gerçek gücünü ortaya çıkarır, <color=#ffacff>Elektrik Alan Hasarı</color> verdikten kısa bir süre sonra 2 defa orta aşama <color=#ffffff73>(16.24%~29.23% Saldırı)</color> ve 1 defa son aşama <color=#ffacff>Elektrik Alan Hasarı</color> <color=#ffffff73>(116.93%~210.47% Saldırı)</color> verir ve bunların tümü Ay Yüklü Hasarı sayılır.\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Flins'in Becerisi güçlenir: Yakında Şimşek Bulutları olması halinde fazladan 2 defa daha orta aşama Ay Yüklü <color=#ffacff>Elektrik Alan Hasarı</color> verir.\nFlins <color=#ffd780>Kuzey Diyarı Mızrak Fırtınası</color> özel Element Becerisini kullandığında 6sn boyunca <color=#ffd780>Kadim Ritüel: Gecenin Varışı</color> Element Patlaması, özel <color=#ffd780>Gürleyen Senfoniye</color> dönüşür.\n<color=#ffd780>Gürleyen Senfoni</color>\nFlins daha az Element Enerjisi tüketerek özel bir Element Patlaması kullanır ve bir defa Ay Yüklü Hasarı sayılan <color=#ffacff>Elektrik Alan Hasarı</color> <color=#ffffff73>(71.46%~128.62% Saldırı)</color> verir.\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Flins'in Becerisi güçlenir: Yakında Şimşek Bulutları olması halinde Flins fazladan bir defa daha Ay Yüklü <color=#ffacff>Elektrik Alan Hasarı</color> verir <color=#ffffff73>(103.94%~187.08% Saldırı).</color>\n<color=#ffffffd9>İkinici Takımyıldızı</color>\n<color=#ffd780>Kuzey Diyarı Mızrak Fırtınası</color> özel Element Becerisini kullandıktan sonra 6sn içinde Flins'in sıradaki Normal Saldırısı bir düşmana isabet ettiğinde, Flins'in Saldırısının %50'si kadar fazladan <color=#ffacff>Elektrik Alan Hasarı</color> verir. Bu Hasar, Ay Yüklü Hasarı sayılır.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\n<color=#ffd680>Ebedi Metcezir</color> Element Becerisi kullanıldıktan sonra Columbina bir <color=#ffd680>Yer Çekimi Dalgası</color> çağırır.\n<color=#ffd680>Yer Çekimi Dalgası</color> alandayken yakındaki grup üyeleri Ay Tepkimeleri tetiklerse veya Ay Tepkimesi Hasarı verirse Columbina 2 saniyeliğine Yeni Ayın Alameti etkisini kazanır ve sürekli olarak <color=#ffd680>Yer Çekimi</color> biriktirir. Her 2 saniyede 20 <color=#ffd680>Yer Çekimi</color> biriktirilebilir.\nColumbina en fazla 60 <color=#ffd680>Yer Çekimi</color> biriktirebilir ve <color=#ffd680>Yer Çekimi Dalgasının</color> süresi sona erdiğinde bu birikim kaybolur.\n<color=#ffd680>Yer Çekimi</color> birikimi sınıra ulaştığında özel bir Yer <color=#ffd680>Çekimi Müdahalesi</color> tetiklenir. Columbina için en çok <color=#ffd680>Yer Çekimi</color> biriktiren Ay Tepkimesi türü Ay Yüklü ise, <color=#ffd680>Yer Çekimi Müdahalesi</color> tek seferlik <color=#ffacff>Elektrik Alan Hasarı</color> <color=#ffffff73>(4.7%~8.47% Maks. Can)</color> verir. Bu Hasar, Ay Yüklü Hasarı olarak kabul edilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Ay Kristalleşmesi",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Toprak, Su elementi ile buluştuktan sonra üç Ay Akıntısı ortaya çıkar. Kristalleşme tepkimesi 3 kere tetiklendikten sonra; bu üç Ay Akıntısı, yakındaki düşmanlara Ay Kristalleşmesi Hasarı veren Ay Akıntısı. Bu, üç eşzamanlı Toprak Hasarı demektir, ve üçüncü tepkimenin gerçekleştiği düşmana hedef alınır. Ay Akıntılarından yeterince uzakta başka bir Kristalleşme tepkimesi gerçekleştirilirse, öncekiler yok olmadan yenileri oluşturulur.\nAy Kristalleşmesi, Ay Yüklü ile benzer özellikler taşır. Bireysel Ay Yüklü Hasarı Formülü %180 çarpanı, Doğrudan Ay Yüklü Hasarı %300 çarpanı kullanırken, Ay Kristalleşmesi Hasarı sırasıyla %96 ve %160 kullanır."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Akıntıları Ay Kristalleşmesi Hasarı =</color>\n<color=#ffffffd9>= 96% × Karakter Sv. Çarpanı × (1 + Temel Bonus %) ×</color>\n<color=#ffffffd9>× (1 + Element Ustalığı Bonusu +</color> <color=#ffffff>Ay Kristalleşmesi</color> <color=#ffffffd9>Bonusu %) ×</color>\n<color=#ffffffd9>× Düşman Toprak Direnci Çarpanı × (100% + [Kritik Hasar])</color>\n<color=#ffffffd9>Doğrudan Ay Kristalleşmesi Hasarı =</color>\n<color=#ffffffd9>= 160% × Nitelik × (1 + Temel Bonus %) ×</color>\n<color=#ffffffd9>× (1 + Element Ustalığı Bonusu +</color> <color=#ffffff>Ay Kristalleşmesi</color> <color=#ffffffd9>Bonusu %) ×</color>\n<color=#ffffffd9>× Düşman Toprak Direnci Çarpanı × (100% + [Kritik Hasar])</color>\n<color=#ffffffd9>Doğrudan Ay Kristalleşmesi Hasarı Nitelikleri</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\n<color=#ffd680>Ebedi Metcezir</color> Element Becerisi kullanıldıktan sonra Columbina bir <color=#ffd680>Yer Çekimi Dalgası</color> çağırır.\n<color=#ffd680>Yer Çekimi Dalgası</color> alandayken yakındaki grup üyeleri Ay Tepkimeleri tetiklerse veya Ay Tepkimesi Hasarı verirse Columbina 2 saniyeliğine Yeni Ayın Alameti etkisini kazanır ve sürekli olarak <color=#ffd680>Yer Çekimi</color> biriktirir. Her 2 saniyede 20 <color=#ffd680>Yer Çekimi</color> biriktirilebilir.\nColumbina en fazla 60 <color=#ffd680>Yer Çekimi</color> biriktirebilir ve <color=#ffd680>Yer Çekimi Dalgasının</color> süresi sona erdiğinde bu birikim kaybolur.\n<color=#ffd680>Yer Çekimi</color> birikimi sınıra ulaştığında özel bir Yer <color=#ffd680>Çekimi Müdahalesi</color> tetiklenir. Columbina için en çok <color=#ffd680>Yer Çekimi</color> biriktiren Ay Tepkimesi türü Ay Kristalleşmesi ise, <color=#ffd680>Yer Çekimi Müdahalesi</color> tek seferlik <color=#ffe699>Toprak Alan Hasarı</color> <color=#ffffff73>(8.82%~15.88% Maks. Can)</color> verir. Bu Hasar, Ay Kristalleşmesi Hasarı olarak kabul edilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "Liyue efsanelerinde geçen Beyaz At Adeptus. Zibai adıyla bilinir ve Liyue mitolojisinin en gizemli figürüdür.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\nEski güçlerinin bir gölgesini çağırarak <color=#ffd680>Ay Döngüsü Değişimi</color> moduna geçer. The Elemental Skill <color=#ffd680>Heaven and Earth Made Manifest</color> will be converted to the Elemental Skill <color=#ffd680>Spirit Steed's Stride</color> : <color=#ffd680>Yerin ve Göğün Tezahürü</color> Element Becerisi de <color=#ffd680>Ruh Atının Koşusu</color> Element Becerisine dönüşür: Zibai en az 70 <color=#ffd680>Döngü Değişimi Işıltısına</color> sahip olduğunda 70 <color=#ffd680>Döngü Değişimi Işıltısı</color> harcayıp <color=#ffd680>Ruh Atının Koşusu</color> becerisini kullanarak iki defa <color=#ffe699>Toprak Hasarı</color> verebilir. İkinci hasar, Ay Kristalleşmesi Tepkimesi Hasarı olarak kabul edilir. <color=#ffffff73>(140.97%~253.74% Defans).</color>\n<color=#ffd780>Ay Döngüsü Değişimi</color> modundayken Zibai Normal Saldırı yaptığında dördüncü saldırısı fazladan bir defa daha <color=#ffe699>Toprak Hasarı</color> verir. Bu ek Hasar Ay Kristalleşmesi Tepkimesi Hasarı sayılır. <color=#ffffff73>(29.46%~53.02% Defans).</color>\n<color=#ffffffd9>Element Patlaması</color>\nZibai, Yeşim Işığı Gölgeliğini kullanarak iki defa <color=#ffe699>Toprak Hasarı</color> verir. İkinci hasar, Ay Kristalleşmesi Tepkimesi Hasarı olarak kabul edilir. <color=#ffffff73>(177.74%~319.94% Defans).</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Nod-Krai Maceracılar Loncasına danışmanlık yapan bir doğa bilimci.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\nYakınlarda Ay Akıntısı varsa Lumi yakındaki düşmanlara <color=#ffe699>Toprak Alan Hasarı</color> verir ve bu Hasar, Ay Kristalleşmesi Tepkimesi Hasarı olarak kabul edilir. (100.0%~180.0% Defans).\nElement Becerisini kullandıktan sonra Element Becerisine veya Normal Saldırısına art arda Dokunulduğunda Linnea, Lumi'yi parlak mücevherlerle besler. Karnı doyan Lumi, <color=#ffd780>Mutlak Güç Formunda</color> hücuma kalkarak Ay Kristalleşmesi Tepkimesi Hasarı olarak kabul edilen ekstra güçlü bir <color=#ffe699>Toprak Alan Hasarı</color> verir (400.0%~720.0% Defans) ve ardından <color=#ffd780>Standart Güç Formuna</color> geçer.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Ay Çiçeklenmesi",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Çiçeklenmesi, doğrudan bir hasar biçimidir; Çiçeklenme ve Doğa çekirdeklerinden ayrıdır.\nDoğa ile Su tepkimeye girdiğinde normalde görünen Çiçeklenme animasyonu yerine Ay Çiçeklenmesi belirir, normal bir Doğa çekirdeği oluşturur ve partiye bir yük Taze Çiy kazandırır.\nBu yükler, ekranın sağ orta kısmındaki karakter simgelerinin altında üç küçük ay sembolünden oluşan bir simge olarak gözükür.\nHer yükün tamamen dolması 2.5 saniye sürer ve bir sonraki yük, önceki tamamen bitmeden dolmaya başlayamaz.\nMevcut yük tamamlanmadan başka bir Ay Çiçeklenmesi tetiklenirse bir sonraki hemen dolmaya başlar.\n3 yüke ulaşmadan önce bazıları kısmen dolu kalabilir, ancak kullanıldığında sadece tamamen dolu olan yükler harcanır.\nYükün ilerlemesi, Ay Çiçeklenmesini sağlayan karakter takımda olduğu sürece korunur.\nAy Çiçeklenmesinin oluşturduğu Doğa Çiçekleri, normal Çiçeklenme Çekirdekleriyle tamamen aynı davranır: kendiliğinden patlayabilir, Nilou'nun Bereketli Çekirdeklerine dönülebilir, veya Elektrik ya da Ateş uygulandığında sırayla Aşırı Çiçeklenme ya da Filizlenme tetikleyebilir.\nBu anlatılan durumların hepsinde hasarı değişmez, ve Dönüşümsel Tepkime hasarı olarak kalır.\nTıpkı Doğrudan Ay Yüklü Hasarı gibi, Ay Çiçeklenme Hasarı da tetikleyen karakterlerden alınan önceden tanımlı bir Nitelik kullanılır.\nAncak Tepkime çarpanı %100'dür, bu da formülde göz ardı edilebilmesini sağlar."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Çiçeklenmesi Hasarı =</color>\n<color=#ffffffd9>= Nitelik × (1 + Temel Bonus %) ×</color>\n<color=#ffffffd9>× (1 + Element Ustalığı Bonusu +</color> <color=#ffffff>Ay Çiçeklenmesi</color> <color=#ffffffd9>Bonusu %) ×</color>\n<color=#ffffffd9>× Düşman Doğa Direnci Çarpanı × (100% + [Kritik Hasar])</color>\n<color=#ffffffd9>Ay Çiçeklenmesi Hasarı Nitelikleri</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\nBasılı tutulduğunda, en az 1 <color=#ffd780>Taze Çiy</color> olduğunda kullanılabilir. Lauma tüm Taze Çiyleri tüketerek bir Ebedi İstirahat İlahisi söyler, bir defa normal <color=#99ff88>Doğa Alan Hasarı</color> ve bir defa Ay Çiçeklenmesi Hasarı sayılan <color=#99ff88>Doğa Alan Hasarı</color> verir <color=#ffffff73>(Her Taze Çiy başına 152%~273.6% Element Ustalığı).</color>\n<color=#ffffffd9>Altıncı Takımyıldızı</color>\n<color=#ffd780>Donuk Koru Mabedi</color> düşmanlara vurduğunda, fazladan 1 kere daha Lauma'nın Element Ustalığının %185'i kadar <color=#99ff88>Doğa Alan Hasarı</color> verir. Bu Hasar, Ay Çiçeklenmesi Hasarı sayılır.\nLauma, Solgun İlahi kademesi varken bir Normal Saldırı yaptığında 1 kademe tüketerek Hasar türünü çevirir ve Element Ustalığının %150'si kadar <color=#99ff88>Doğa Hasarı</color> verir. Bu Hasar, Ay Çiçeklenmesi Hasarı sayılır.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "Sırlar Arşivi'nin son derece yetenekli sahibi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Becerisi</color>\n<color=#ffd680>Senet Stratejisi: Binbir Gece Dansı</color> Element Becerisinin sonucunda Gölge Dansı durumuna girdiysen ve en az 1 Taze Çiyin varsa Nefer'ın Yüklü Saldırıları değişerek özel Yüklü Saldırı \"Hayali Performans\" olur. Hayali Performans Dayanıklılık tüketmez.\nNefer, kendinin gölgelerini çağırarak düşmanlara karşı Ortak Saldırılar yapar. Nefer 2 aşama, gölgeler ise 3 aşama <color=#99ff88>Doğa Alan Hasarı</color> verir. Gölgelerin verdiği Hasar Ay Çiçeklenmesi Hasarı sayılır <color=#ffffff73>(96%~172.8% Element Ustalığı, 96%~172.8% Element Ustalığı, 128%~230.4% Element Ustalığı).</color>\n<color=#ffffffd9>Altıncı Takımyıldızı</color>\nNefer <color=#ffd780>Hayali Performans</color> gerçekleştirdiğinde kendi verdiği ikinci aşama Hasar değişerek Element Ustalığının %85'i kadar <color=#99ff88>Doğa Alan Hasarı</color> verir. Ayrıca <color=#ffd680>Hayali Performans</color> saldırıları sona erdiğinde Nefer'ın Element Ustalığının %120'si kadar <color=#99ff88>Doğa Alan Hasarı</color> veren ek bir saldırı gerçekleşir. Yukarıda bahsedilen tüm Hasarlar, <color=#ffd680>Hayali Performans</color> tarafından verilen Ay Çiçeklenmesi Hasarı sayılır.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Yüklü Saldırı</color>\nKısa bir süre kullanıldıktan sonra belirli miktarda Dayanıklılık harcayarak <color=#80c0ff>Su Alan Hasarı</color> verir.\nEğer en az 1 <color=#ffd780>Taze Çiye</color> sahipsen Columbina'nın Yüklü Saldırısı değişerek özel Yüklü Saldırı <color=#ffd780>Ay Çiyi Arınması</color> olur. Bu özel Yüklü Saldırı Dayanıklılık harcamaz, 1 Taze Çiy tüketerek önündeki düşmanlara 3 defa <color=#99ff88>Doğa Alan Hasarı</color> verir. Bu Hasar Ay Çiçeklenmesi Hasarı sayılır. <color=#ffffff73>(1.51%~2.72% Maks. Can ×3).</color>\n<color=#ffffffd9>Element Becerisi</color>\n<color=#ffd680>Ebedi Metcezir</color> Element Becerisi kullanıldıktan sonra Columbina bir <color=#ffd680>Yer Çekimi Dalgası</color> çağırır.\n<color=#ffd680>Yer Çekimi Dalgası</color> alandayken yakındaki grup üyeleri Ay Tepkimeleri tetiklerse veya Ay Tepkimesi Hasarı verirse Columbina 2 saniyeliğine Yeni Ayın Alameti etkisini kazanır ve sürekli olarak <color=#ffd680>Yer Çekimi</color> biriktirir. Her 2 saniyede 20 <color=#ffd680>Yer Çekimi</color> biriktirilebilir.\nColumbina en fazla 60 <color=#ffd680>Yer Çekimi</color> biriktirebilir ve <color=#ffd680>Yer Çekimi Dalgasının</color> süresi sona erdiğinde bu birikim kaybolur.\n<color=#ffd680>Yer Çekimi</color> birikimi sınıra ulaştığında özel bir Yer <color=#ffd680>Çekimi Müdahalesi</color> tetiklenir. Columbina için en çok <color=#ffd680>Yer Çekimi</color> biriktiren Ay Tepkimesi türü Ay Çiçeklenmesi ise, <color=#ffd680>Yer Çekimi Müdahalesi</color> tek seferlik <color=#99ff88>Doğa Alan Hasarı</color> verir. Bu Hasar, Ay Çiçeklenmesi Hasarı olarak kabul edilir. <color=#ffffff73>(1.41%~2.53% Maks. Can ×5).</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Temel Hasar Çarpanları",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "Farklı uluslara ait mekanik parçalar birleştirilerek yapılmış çok amaçlı bir robot. Göğsündeki Kaynak Çekirdeği adeta yıllara meydan okuyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Elektrik Yüklü tepkimesi tetiklediğinde bu Ay Yüklü tepkimesine dönüşür. Ineffa'nın sahip olduğu her 100 Saldırı, Ay Yüklü tepkimesinin Temel Hasarını %0,7 artırır; bu Temel Hasar en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "Kuzeydeki bir adanın deniz fenerini ve mezarlığını gözeten Nod-Krailı bir Işık Muhafızı. Oldukça esrarengiz, kültürlü ve nazik bir beyefendi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/26/4ac47a285a0abaada08f3216bdd22b0e_7846853832529267058.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Elektrik Yüklü tepkimesi tetiklediğinde bu Ay Yüklü tepkimesine dönüşür. Flins'in sahip olduğu her 100 Saldırı, Ay Yüklü tepkimesinin Temel Hasarını %0,7 artırır; bu Temel Hasar en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Çiçeklenme tepkimesi tetiklediğinde bu Ay Çiçeklenmesi tepkimesine dönüşür. Lauma'nın sahip olduğu her Element Ustalığı puanı, Ay Çiçeklenmesi tepkimesinin Temel Hasarını %0,0175 artırır; bu Temel Hasar en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "Sırlar Arşivi'nin son derece yetenekli sahibi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Çiçeklenme tepkimesi tetiklediğinde bu Ay Çiçeklenmesi tepkimesine dönüşür. Nefer'ın sahip olduğu her Element Ustalığı puanı, Ay Çiçeklenmesi tepkimesinin Temel Hasarını %0,0175 artırır, Temel Hasar bu şekilde en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Elektrik Yüklü, Çiçeklenme veya Su Kristalleşmesi tepkimesi tetiklediğinde bu tepkime sırasıyla Ay Yüklü, Ay Çiçeklenmesi veya Ay Kristalleşmesi tepkimesine dönüşür. Grup üyeleri tarafından verilen Ay Tepkimesi Hasarı, Columbina'nın Maks. Can değerine göre bir Temel Hasar artışı kazanır. Her 1.000 Maks. Can başına Ay Tepkimelerinin Temel Hasarı %0,2 artar. Bu artış en fazla %7 olabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "Liyue efsanelerinde geçen Beyaz At Adeptus. Zibai adıyla bilinir ve Liyue mitolojisinin en gizemli figürüdür.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Su Kristalleşmesi tepkimesi tetiklediğinde bu, Ay Kristalleşmesi tepkimesine dönüşür. Zibai'ın sahip olduğu her 100 Savunma, Ay Kristalleşmesi tepkimesinin Temel Hasarını %0,7 artırır; en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Nod-Krai Maceracılar Loncasına danışmanlık yapan bir doğa bilimci.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Ay Sembolü Kutsaması Pasifi</color>\nBir grup üyesi Su Kristalleşmesi tepkimesi tetiklediğinde bu, Ay Kristalleşmesi tepkimesine dönüşür. Linnea'nın sahip olduğu her 100 Savunma, Ay Kristalleşmesi tepkimesinin Temel Hasarını %0,7 artırır; en fazla %14 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Element Ustalığı Bonusu Çarpanı",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffd680>Ay Sembolü: Yükselen Partıltı</color> etkinken ve Ay Sembolü olmayan karakterler Element Becerilerini veya Patlamalarını kullandığında Element Ustalığı Bonusu toplamda %36'ya kadar artabilir.\nArtış, Element Becerisi veya Patlaması kullanan karakterin elementine ve karşılık gelen istatistiğine bağlıdır:\nSu: Her 1.000 Maks. Can başına + %0,6\nAteş / Elektrik / Buz: Her 100 Saldırı başına + %0,9\nToprak: Her 100 Defans başına + %1\nRüzgar / Doğa: Her 100 Element Ustalığı başına + %2,25"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>[ (6 × Element Ustalığı) / (Element Ustalığı + 2000) ] + [ 0~36%]</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Tepkime Bonusu Çarpanı",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Karakterler</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "Farklı uluslara ait mekanik parçalar birleştirilerek yapılmış çok amaçlı bir robot. Göğsündeki Kaynak Çekirdeği adeta yıllara meydan okuyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Takımyıldızı</color>\nIneffa, Optik Akış Bariyer Kalkanını etkinleştirdiğinde yakındaki tüm grup üyeleri 20sn boyunca Taşıyıcı Akış Kompoziti etkisi kazanır: Ay Yüklü Hasarı, Ineffa'nın sahip olduğu her 100 Saldırı başına %2,5 artar, en fazla %50 artabilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "Kuzeydeki bir adanın deniz fenerini ve mezarlığını gözeten Nod-Krailı bir Işık Muhafızı. Oldukça esrarengiz, kültürlü ve nazik bir beyefendi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/26/4ac47a285a0abaada08f3216bdd22b0e_7846853832529267058.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Yükseltme Pasifi</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Flins'in tetiklediği Ay Yüklü tepkimeleri %20 daha fazla Hasar verir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8397,
+        "name": "Aino",
+        "desc": "Makinalara ve tatlı abur cuburlara düşkün, Nod-Krailı dahi bir mekanikçi ve mucit.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\nAino <color=#ffd780>Hassas Hidronik Soğutucu</color> Element Patlamasını kullandıktan sonra 15sn boyunca, yakındaki aktif karakterlerin verdiği Elektrik Yüklü, Çiçeklenme, Ay Yüklü ve Ay Çiçeklenmesi tepkimesi Hasarları %15 artar.\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Yukarıda bahsedilen tepkimelerin verdikleri Hasar %20 daha artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 37,
+        "name": "Mona",
+        "desc": "<p>Kendisini \"Astrolog Mona Megistus\" olarak tanıtan ve bu unvana uygun yeteneklere sahip gizemli genç bir astrolog. Bilgili olmasına karşın kibirlidir.</p>",
+        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Takımyıldızı</color>\n<color=#ffffffa6>Kendi grup üyelerinden biri Alamet etkisi altındayken Ay Kristalleşmesi ve Ay Yüklü Hasarı %15 artar.</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 3609,
+        "name": "Baizhu",
+        "desc": "<p>Bubu Eczanesi'nin sahibi. Genelde Changsheng adında beyaz bir yılanla beraber dolaşır. Tıp bilgisi engin, planları üstü kapalıdır.</p>",
+        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/28/145542732/05599650d7f42e1c4adde373de6b297d_2841207865565455085.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Dördüncü Yükseltme Pasifi</color>\nKusursuz Kalkan tarafından iyileştirilen karakterler, Yeşil Talihin Yılı etkisini kazanır. Baizhu'nun 50.000'e kadar sahip olduğu her 1.000 Maks. Can, iyileştirilen karakterlerin verdiği Ay Çiçeklenmesi Hasarını %0,7 artırır. Bu etki 6 saniye sürer",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7627,
+        "name": "Ifa",
+        "desc": "İster insan olsun ister hayvan, her canlının ve yaşamın kıymetini bilerek hayatını sürdüren, Çiçek Tüyü Klanından bir veteriner hekim.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Yükseltme Pasifi</color>\nIfa Gece Ruhunun Lütfu durumundayken gruptaki tüm karakterlerin sahip olduğu toplam Gece Ruhu puanı kadar <color=#ffd780>Kurtarma Kiti</color> puanı kazanır. Ifa'nın sahip olduğu her <color=#ffd680>Kurtarma Kiti</color> puanı, yakındaki grup üyelerinin verdiği Elektrik Yüklü ve Girdap Hasarını %1,5 artırır, Ay Yüklü Hasarını %0,2 artırır, Yıldız Girdabı Tepkimesi Hasarını ise %0.24 artırır. Ifa'nın Gece Ruhunun Lütfu durumu sona erdiğinde puanlar sıfırlanır.\n<color=#ffffffd9>İkinci Takımyıldızı</color>\nIfa Gece Ruhunun Lütfu durumundayken grubun sahip olduğu toplam Gece Ruhu puanı 60'ın üzerindeyse, 60'ın üzerindeki her 1 puan başına Ifa fazladan 4 <color=#ffd780>Kurtarma Kiti</color> puanı kazanır.\nEk olarak, Ifa'nın Kurtarma Kiti sınırı 50 artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>İkinci Takımyıldızı</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Yakındaki tüm grup üyelerinin verdiği Ay Çiçeklenmesi Hasarı %40 artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Patlaması</color>\nTepeler ve dalgalar, yeni ayın gümüş ışığı altında birleşir. Çevredeki araziyi geçici olarak <color=#ffd780>Ay Alanına</color> dönüştürür ve <color=#80c0ff>Su Alan Hasarı</color> verir. Mevcut aktif karakterler Ay Alanı içindeyken tüm grup üyelerinin verdiği Ay Tepkimesi Hasarı artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "Liyue efsanelerinde geçen Beyaz At Adeptus. Zibai adıyla bilinir ve Liyue mitolojisinin en gizemli figürüdür.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Takımyıldızı</color>\n<color=#ffd680>Ay Döngüsü Değişimi</color> moduna her geçildiğinde ilk kullanılan <color=#ffd680>Ruh Atının Koşusunda</color> 2. vuruştaki Ay Kristalleşmesi Tepkimesi Hasarı %220 artar.\n<color=#ffffffd9>İkinci Takımyıldızı</color>\n<color=#ffd780>Ay Döngüsü Değişimi</color> modundayken yakındaki tüm grup üyelerinin Ay Kristalleşmesi Tepkimesi Hasarı %30 artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9123,
+        "name": "Illuga",
+        "desc": "Kabus Sarıasmaları araştırma ekibinin bir üyesi ve Işık Muhafızlarının en genç ekip komutanı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Patlaması</color>\nLambayı yakmak <color=#ffe699>Toprak Alan Hasarı</color> verir ve 20 saniyeliğine Lanetli Gecede Öten Sarıasma etkisi kazanılır. Bu etki aktifken Illuga 21 kademe <color=#ffd780>Bülbülün Şarkısı</color> kazanır. Yakındaki aktif grup üyelerinin Normal Saldırıları, Yüklü Saldırıları, Havadan Saldırıları, Element Becerileri ve Element Patlamaları düşmanlara <color=#ffe699>Toprak Hasarı</color> verdiğinde 1 kademe Bülbülün Şarkısı tüketilir ve verilen Hasar artar. Hasar artışı Illuga'nın Element Ustalığına bağlıdır. Hasar, Ay Kristalleşmesi ile verilirse daha da artar.\n<color=#ffffffd9>Dördüncü Yükseltme Pasifi</color>\n<color=#ffd780>Bülbülün Şarkısı</color> etkileri gelişir: Grupta 1/2/3 <color=#80c0ff>Su</color> veya <color=#ffe699>Toprak</color> karakteri olduğunda Bülbülün Şarkısı Hasarı daha da artar. Hasar artışı, Illuga'nın Element Ustalığının %7/%14/%24'üne eşittir. Söz konusu Hasar bir Ay Kristalleşmesi tepkimesiyle verilirse Hasar artışı, Illuga'nın Element Ustalığının %48/%96/%160'ına eşit olur.\n<color=#ffffffd9>Silahlar</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8299,
+        "name": "Kırık Hale",
+        "desc": "Çın Çın Krumkake Atölyesi tarafından yapılmış, kendi etrafında dönen mekanik bir kılıç. Geçmiş çağların sırlarını içinde barındırıyor...",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/6f0271a3d35033b8ec7260faa56b8cc1_2090404062568539078.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Bu etki aktifken kuşanan karakter bir Kalkan oluşturduğunda 20sn boyunca Elektrik Fermanı etkisi kazanır: Yakındaki tüm grup üyelerinin verdiği Ay Yüklü Hasarı <color=#37ffff>40%/50%/60%/70%/80%</color> artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8517,
+        "name": "Kara İlik Feneri",
+        "desc": "Gece gibi karanlık bir alaşımdan yapılma, birbirine geçmiş kemikleri andıran çerçevesi içinde hayalet misali soğuk bir ışık parıldayan bir fener. Bir zamanlar gizli bir örgüte ait olduğu ve değerli bir hazine olarak görüldüğü söylenir.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/fca1d073841a27aa921fb0cdadcc1814_4456705496709264629.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Çiçeklenmesi Hasarı <color=#37ffff>12%/15%/18%/21%/24%</color> artar. Ay Sembolü: Yükselen Parıltı: Ay Çiçeklenmesi Hasarı <color=#37ffff>12%/15%/18%/21%/24%</color> daha artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8514,
+        "name": "Madenci Küreği",
+        "desc": "Metal bir tarım aletinden yapıldığı anlaşılan bir mızrak. İlk bakışta oldukça sıradan görünmesine karşın incelikli tasarımı, kaliteli olduğu yadsınamayacak pek çok teçhizat barındırıyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/02b62205aa9b8bbf8db3f7dfd81c2722_4251757494889514703.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Yüklü Hasarı <color=#37ffff>12%/15%/18%/21%/24%</color> artar. Ay Sembolü: Yükselen Parıltı: Ay Yüklü Hasarı <color=#37ffff>12%/15%/18%/21%/24%</color> daha artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8838,
+        "name": "Kanlı Harabe",
+        "desc": "Acımasız savaşlar sırasında siyah renge bürünmüş bir uzun mızrak. Fener ışığının ruhani mavi ışığında havai bir renkle parlıyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/f842bb3bf454987301dd1bedd3be0c06_372682473601768051.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Bir Element Patlaması kullandıktan sonra 3,5sn boyunca kuşanan karakterin düşmanlara verdiği Ay Yüklü Hasarı <color=#37ffff>36%/48%/60%/72%/84%</color> artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8836,
+        "name": "Gece Dokuyanın Sırlar Aynası",
+        "desc": "Ay Hanımı'nın doğuşuna tanıklık ettiği söylenen, kusursuz gümüşten yapılmış bir ayna. Donuk Ayın Çocukları için kıyas kabul etmez ölçüde değerli bir nesne.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d28b849e0abef976114ea7ecef92960e_4616051474368823347.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Kuşanan karakter, Element Becerisiyle Su ya da Doğa Hasarı verdiğinde Uzak Kuzeyin Duası etkisini kazanır. Yakındaki bir grup üyesi Ay Çiçeklenmesi tepkimesi tetiklediğinde kuşanan karakter Yeni Ay Mısrası etkisi kazanır. Uzak Kuzeyin Duası ve Yeni Ay Mısrası etkileri aynı anda var olduğunda yakındaki tüm grup üyelerinin Ay Çiçeklenmesi Hasarı <color=#37ffff>40%/50%/60%/70%/80%</color> artar. Bu etki birikemez. Bahsi geçen tüm etkiler, kuşanan karakter alanda olmasa da tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10547,
+        "name": "Altuni Buzul Yemin",
+        "desc": "Kadim bir beyaz ağaçtan oyulmuş, geçmiş çağlarda bir zamanlar kuzey topraklarının Ayaz Perisi Kralı tarafından kullanılan bir uzun yay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/56dfea855cb96781fc3fa4409463e523_641344848709162695.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Kuşanan karakterin Element Becerisi veya Ay Kristalleşmesi saldırıları düşmanlara isabet ettiğinde 6 saniyeliğine Buz Feyinin Lütfu etkisi kazanılır: Kuşanan karakter tarafından verilen Ay Kristalleşmesi Tepkimesi Hasarı <color=#36ffff>40%/50%/60%/70%/80%</color> artar. Bu etki aktifken kuşanan karakterin yakınında Ay Akıntısı varsa yakındaki diğer tüm grup üyeleri Buz Feyinin Muzipliği etkisini kazanır: Verilen Ay Kristalleşmesi Tepkimesi Hasarı <color=#36ffff>20%/25%/30%/35%/40%</color> artar. Bu etki, kuşanan karakter alanda olmasa bile tetiklenebilir.\n<color=#ffffffd9>Yadigârlar</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 2067,
+        "name": "Yıldırım Öfkesi",
+        "desc": "",
+        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/reliquary/Thundering Fury/flower_of_life_icon.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4 Parça Set</color>\nAy Yüklü ile verilen Hasarı %40 artırır.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 3321,
+        "name": "Kayıp Cennet Çiçeği",
+        "desc": "",
+        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/50ce09dfa5a91a33aa9cedfb15bcf2d1_864016614991586234.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4 Parça Set</color>\nKuşanan karakterin Ay Çiçeklenmesi tepkimesi Hasarı %10 artar. Buna ek olarak kuşanan karakter Çiçeklenme, Aşırı Çiçeklenme, Ay Çiçeklenmesi veya Filizlenme tepkimelerini tetiklerse yukarıdaki etkilere ek olarak %25 artış daha kazanır. Bu etkinin her bir kademesi 10 saniye sürer. Aynı anda 4 kademeye kadar birikebilir. Bu etki her bir saniyede bir defa tetiklenebilir. Bu etki, kuşanan karakter savaş alanında olmasa da tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8520,
+        "name": "Gökyüzü Duvağının Açıldığı Gece",
+        "desc": "",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/25c4512875bad223765a5a32c82b09a4_7122872897984003318.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4 Parça Set</color>\nYakındaki grup üyeleri Ay Tepkimeleri tetiklediğinde kuşanan karakter alandaysa 4sn boyunca Ay Parıltısı: Niyet etkisi kazanır: Tüm grup üyelerinin Ay Tepkimesi Hasarı, üyelerin sahip olduğu farklı her Ay Parıltısı etkisi için %10 artar. Ay Parıltısı etkileri birikmez.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8521,
+        "name": "İpeksi Ayın Serenadı",
+        "desc": "",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/b8350998129a66e67c1a7691153da68d_6559589601591776539.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4 Parça Set</color>\nElement Hasarı verildiğinde 8sn boyunca Ay Parıltısı: Adanmışlık etkisi kazanılır: Bu etki, kuşanan karakter savaş alanında olmasa da tetiklenebilir. Tüm grup üyelerinin Ay Tepkimesi Hasarı, üyelerin sahip olduğu farklı her Ay Parıltısı etkisi için %10 artar. Ay Parıltısı etkileri birikmez.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Hasar Artışı Bonusu",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Tepkimelerinin verdiği hasarı artıran bazı yetenekler vardır. Bu bonuslar sadece bu iki çarpandan etkilenip doğrudan nihai hesaplamaya eklenir: Düşmanın Element Direnci ve (vuruş kritik atarsa) tetikleyen karakterin Kritik Hasar Çarpanı."
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Patlaması</color>\nYakındaki grup üyeleri Ay Çiçeklenmesi Hasarı verdiğinde 1 kademe Solgun İlahi tüketilir ve verilen Hasar, Lauma'nın Element Ustalığına göre artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Nod-Krai Maceracılar Loncasına danışmanlık yapan bir doğa bilimci.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Takımyıldızı</color>\nYakındaki grup üyeleri Ay Kristalleşmesi Tepkimesi Hasarı verdiğinde, verilen Hasarı artırmak için 1 kademe Alan Kataloğu tüketilir. Hasar artışı, Linnea'nın Savunmasının %75'ine eşittir.\nAyrıca Lumi <color=#ffd780>Mutlak Güç Formundayken</color> <color=#ffd780>Milyon Tonluk Darbe</color> kullandığında Linnea 5 kademeye kadar Alan Kataloğu tüketebilir. Her kademe, verilen Hasarı Linnea'nın Savunmasının %150'si kadar artırır.\n<color=#ffffffd9>Altıncı Takımyıldızı</color>\n<color=#ffd780>Karşı Hamle: Lumi'nin Savaş Narası!</color> Element Becerisi kullanıldığında veya Ay Akıntısı Ahengi tetiklendiğinde Linnea doğrudan maksimum sayıda <color=#ffd780>Alan Kataloğu</color> kademesi kazanır. <color=#ffd780>Alan Kataloğu</color> tüketilirken orijinal sayının iki katı kadar kademe tüketilir, böylece Hasar artışı orijinal değerin %150'sine yükseltilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Yükselme Çarpanı",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Özel Hasar Artışı etkisi. Diğer Hasar artış etkilerinden bağımsız olarak hesaplanır."
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "Kuzeydeki bir adanın deniz fenerini ve mezarlığını gözeten Nod-Krailı bir Işık Muhafızı. Oldukça esrarengiz, kültürlü ve nazik bir beyefendi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/26/4ac47a285a0abaada08f3216bdd22b0e_7846853832529267058.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\nFlins'in tetiklediği Ay Yüklü tepkimelerinin verdiği Hasar %35 <color=#ffd780>artar</color> .\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Yakındaki tüm grup üyelerinin verdiği Ay Yüklü Hasarı %10 <color=#ffd780>artar</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Yakındaki tüm grup üyelerinin Ay Çiçeklenmesi Hasarı %25 <color=#ffd780>artar</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "Sırlar Arşivi'nin son derece yetenekli sahibi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı:</color> Nefer'ın Ay Çiçeklenmesi Hasarı %15 <color=#ffd780>artar</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %1,5 yükselir.\n<color=#ffffffd9>İkinci Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %7 yükselir.\n<color=#ffffffd9>Üçüncü Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %1,5 yükselir.\n<color=#ffffffd9>Dördüncü Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %1,5 yükselir.\n<color=#ffffffd9>Beşinci Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %1,5 yükselir.\n<color=#ffffffd9>Altıncı Takımyıldızı</color>\nYakındaki tüm grup üyelerinin Ay Tepkimesi Hasarı %7 yükselir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "Liyue efsanelerinde geçen Beyaz At Adeptus. Zibai adıyla bilinir ve Liyue mitolojisinin en gizemli figürüdür.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\nAyrıca <color=#ffd780>Ruh Atının Koşusu</color> tüm Döngü Değişimi Işıltısı puanlarını tüketecek şekilde değişir. Bu durum, Ruh Atının Koşusunun bu sefer verdiği Hasarı ve Zibai'ın sonraki 3sn içinde verdiği Ay Kristalleşmesi Tepkimesi Hasarı, 70'in üzerinde tüketilen her puan başına %1,6 <color=#ffd780>yükseltir</color> . Bu etki birikemez.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Nod-Krai Maceracılar Loncasına danışmanlık yapan bir doğa bilimci.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Altıncı Takımyıldızı</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Yakındaki grup üyelerinin verdiği Ay Kristalleşmesi Tepkimesi Hasarı %25 <color=#ffd780>yükselir</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Takım Bonusu",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>Toprak Elementi Rezonansı: Sağlam Kaya</color>\nAy Kristalleşmesi tepkimeleriyle oluşan ve Ay Akıntıları yakındayken verilen hasar %15 artar, düşmanlara hasar vermek ise 15 saniye boyunca Toprak Dirençlerini %20 azaltır.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Yetenekler",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "Farklı uluslara ait mekanik parçalar birleştirilerek yapılmış çok amaçlı bir robot. Göğsündeki Kaynak Çekirdeği adeta yıllara meydan okuyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Birinci Yükseltme Pasifi</color>\n<color=#ffd780>Birgitta</color> Elektrik Akımı saldırıları yaptığında yakında Ay Yüklü tepkimeleri ile oluşan şimşek bulutları varsa ek bir saldırı daha yapar ve Ineffa'nın Saldırısının %65'i kadar <color=#ffacff>Elektrik Alan Hasarı</color> verir. Bu Hasar, Ay Yüklü Hasarı sayılır.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "Kuzeydeki bir adanın deniz fenerini ve mezarlığını gözeten Nod-Krailı bir Işık Muhafızı. Oldukça esrarengiz, kültürlü ve nazik bir beyefendi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/26/4ac47a285a0abaada08f3216bdd22b0e_7846853832529267058.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Element Patlaması</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Flins'in Becerisi güçlenir: Yakında Şimşek Bulutları olması halinde fazladan 2 defa daha orta aşama Ay Yüklü <color=#ffacff>Elektrik Alan Hasarı</color> verir.\n<color=#ffd780>Gürleyen Senfoni</color>\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Flins'in Becerisi güçlenir: Yakında Şimşek Bulutları olması halinde Flins fazladan bir defa daha Ay Yüklü <color=#ffacff>Elektrik Alan Hasarı</color> verir <color=#ffffff73>(103.94%~187.08% Saldırı).</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "Ay ışığı ve ormanın kutsamasıyla halkına umut olmuş, Donuk Ayın Çocuklarının Hanımı.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>Element Becerisi - Basılı tutma</color>\nBasılı tutulduğunda, en az 1 <color=#ffd780>Taze Çiy</color> olduğunda kullanılabilir. Lauma tüm Taze Çiyleri tüketerek bir Ebedi İstirahat İlahisi söyler, bir defa normal <color=#99ff88>Doğa Alan Hasarı</color> ve bir defa Ay Çiçeklenmesi Hasarı sayılan <color=#99ff88>Doğa Alan Hasarı</color> verir. Tüketilen her Taze Çiy Lauma'ya bir kademe <color=#ffd780>Ay Ezgisi</color> kazandırır. Bu şekilde bir Element Becerisi kullanmak için Basılı Tuttuğun her seferde en fazla 3 Taze Çiy tüketilebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "Sırlar Arşivi'nin son derece yetenekli sahibi.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>Element Becerisi</color>\nGölge Dansı durumundayken eğer en az 1 Taze Çiyin varsa Nefer'ın Yüklü Saldırıları değişerek özel Yüklü Saldırı \"Hayali Performans\" olur.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "Nod-Krai'da doğan Ay Hanımı ve evine geri dönen yeni ay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>Yüklü Saldırı</color>\nEğer en az 1 <color=#ffd780>Taze Çiye</color> sahipsen Columbina'nın Yüklü Saldırısı değişerek özel Yüklü Saldırı <color=#ffd780>Ay Çiyi Arınması</color> olur.\n<color=#ffffff>Element Becerisi</color>\n<color=#ffd680>Yer Çekimi Dalgası</color> alandayken yakındaki grup üyeleri Ay Tepkimeleri tetiklerse veya Ay Tepkimesi Hasarı verirse Columbina 2 saniyeliğine Yeni Ayın Alameti etkisini kazanır ve sürekli olarak <color=#ffd680>Yer Çekimi</color> biriktirir. <color=#ffd680>Yer Çekimi</color> birikimi sınıra ulaştığında özel bir Yer <color=#ffd680>Çekimi Müdahalesi</color> tetiklenir. Columbina için en çok <color=#ffd680>Yer Çekimi</color> biriktiren Ay Tepkimesi türüne bağlı olarak farklı etkiler tetiklenir:",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Nod-Krai Maceracılar Loncasına danışmanlık yapan bir doğa bilimci.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>Birinci Takımyıldızı</color>\n<color=#ffd780>Karşı Hamle: Lumi'nin Savaş Narası!</color> Element Becerisi kullanıldığında veya Ay Akıntısı Ahengi tetiklendiğinde, 10 saniyeliğine Linnea 6 kademe <color=#ffd780>Alan Kataloğu</color> etkisi kazanır. En fazla 18 kademe birikebilir. Yakındaki grup üyeleri Ay Kristalleşmesi Tepkimesi Hasarı verdiğinde, verilen Hasarı artırmak için 1 kademe Alan Kataloğu tüketilir. Hasar artışı, Linnea'nın Savunmasının %75'ine eşittir.\nAyrıca Lumi <color=#ffd780>Mutlak Güç Formundayken</color> <color=#ffd780>Milyon Tonluk Darbe</color> kullandığında Linnea 5 kademeye kadar Alan Kataloğu tüketebilir. Her kademe, verilen Hasarı Linnea'nın Savunmasının %150'si kadar artırır.\n<color=#ffffff>İkinci Takımyıldızı</color>\nAy Akıntısı Ahengi tetiklendikten sonra 8 saniyeliğine gruptaki tüm <color=#80c0ff>Su</color> ve <color=#ffe699>Toprak</color> üyelerinin Kritik Hasarı %40 artar\n<color=#ffd780>Ay Sembolü: Yükselen Parıltı</color> : Lumi, <color=#ffd780>Süper Güç Formundayken</color> <color=#ffd780>Gümbürdeten Topuz</color> veya Mutlak Güç Formundayken <color=#ffd780>Milyon Tonluk Darbe</color> kullandığında bir Ay Akıntısı Ahengi tetiklenir. Bu Ay Akıntısı Ahengi için gruptaki tüm <color=#80c0ff>Su</color> ve <color=#ffe699>Toprak</color> karakterlerinin tepkimede Elementlerini uygulamış olduğu varsayılır.\n<color=#ffffff>Dördüncü Takımyıldızı</color>\nAy Akıntısı Ahengini tetikledikten sonra 5 saniye boyunca Linnea'nın ve mevcut aktif karakterin Savunmasını ayrı ayrı %25 artırır. Linnea alandayken Savunma artışı etkisi birikebilir.\n<color=#ffffff>Altıncı Takımyıldızı</color>\n<color=#ffd780>Geçici Sınıflandırma</color> Takımyıldızının etkileri geliştirilir: <color=#ffd780>Karşı Hamle: Lumi'nin Savaş Narası!</color> Element Becerisi kullanıldığında veya Ay Akıntısı Ahengi tetiklendiğinde Linnea doğrudan maksimum sayıda <color=#ffd780>Alan Kataloğu</color> kademesi kazanır. <color=#ffd780>Alan Kataloğu</color> tüketilirken orijinal sayının iki katı kadar kademe tüketilir, böylece Hasar artışı orijinal değerin %150'sine yükseltilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Silahlar",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8838,
+        "name": "Kanlı Harabe",
+        "desc": "Acımasız savaşlar sırasında siyah renge bürünmüş bir uzun mızrak. Fener ışığının ruhani mavi ışığında havai bir renkle parlıyor.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/f842bb3bf454987301dd1bedd3be0c06_372682473601768051.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Yüklü tepkimesi tetikledikten sonra kuşanan karakter Yıkım Ağıdı etkisi kazanır: 6sn boyunca Kritik Hasarı <color=#37ffff>28%/35%/42%/49%/56%</color> artar ve ayrıca <color=#37ffff>12/13/14/15/16</color> Element Enerjisi yeniler. Element Enerjisi bu şekilde her 14 saniyede bir yenilenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8836,
+        "name": "Gece Dokuyanın Sırlar Aynası",
+        "desc": "Ay Hanımı'nın doğuşuna tanıklık ettiği söylenen, kusursuz gümüşten yapılmış bir ayna. Donuk Ayın Çocukları için kıyas kabul etmez ölçüde değerli bir nesne.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d28b849e0abef976114ea7ecef92960e_4616051474368823347.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Yakındaki bir grup üyesi Ay Çiçeklenmesi tepkimesi tetiklediğinde kuşanan karakter Yeni Ay Mısrası etkisi kazanır: 10sn boyunca Element Becerisi <color=#37ffff>60/75/90/105/120</color> artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10547,
+        "name": "Altuni Buzul Yemin",
+        "desc": "Kadim bir beyaz ağaçtan oyulmuş, geçmiş çağlarda bir zamanlar kuzey topraklarının Ayaz Perisi Kralı tarafından kullanılan bir uzun yay.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/56dfea855cb96781fc3fa4409463e523_641344848709162695.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Kuşanan karakterin Element Becerisi veya Ay Kristalleşmesi saldırıları düşmanlara isabet ettiğinde 6 saniyeliğine Buz Feyinin Lütfu etkisi kazanılır: Kuşanan karakter tarafından verilen Toprak Hasarı <color=#36ffff>40%/50%/60%/70%/80%</color> , Ay Kristalleşmesi Tepkimesi Hasarı <color=#36ffff>40%/50%/60%/70%/80%</color> artar. Bu etki aktifken kuşanan karakterin yakınında Ay Akıntısı varsa yakındaki diğer tüm grup üyeleri Buz Feyinin Muzipliği etkisini kazanır: Verilen Toprak Hasarı <color=#36ffff>20%/25%/30%/35%/40%</color> , Ay Kristalleşmesi Tepkimesi Hasarı <color=#36ffff>20%/25%/30%/35%/40%</color> artar. Bu etki, kuşanan karakter alanda olmasa bile tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Yadigârlar",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 2067,
+        "name": "Yıldırım Öfkesi",
+        "desc": "",
+        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/reliquary/Thundering Fury/flower_of_life_icon.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>4 Parça Set</color>\nAy Yüklü tepkimesi tetiklendiğinde Element Becerisi Bekleme Süresi 1 saniye azalır. 0,8 saniyede bir tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 3321,
+        "name": "Kayıp Cennet Çiçeği",
+        "desc": "",
+        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/50ce09dfa5a91a33aa9cedfb15bcf2d1_864016614991586234.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>4 Parça Set</color>\nKuşanan karakterin Çiçeklenme, Aşırı Çiçeklenme ve Filizlenme tepkimelerinin Hasarı %40 artar, ayrıca Ay Çiçeklenmesi tepkimesi Hasarı %10 artar. Buna ek olarak kuşanan karakter Çiçeklenme, Aşırı Çiçeklenme, Ay Çiçeklenmesi veya Filizlenme tepkimelerini tetiklerse yukarıdaki etkilere ek olarak %25 artış daha kazanır. Bu etkinin her bir kademesi 10 saniye sürer. Aynı anda 4 kademeye kadar birikebilir. Bu etki her bir saniyede bir defa tetiklenebilir. Bu etki, kuşanan karakter savaş alanında olmasa da tetiklenebilir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8520,
+        "name": "Gökyüzü Duvağının Açıldığı Gece",
+        "desc": "",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/25c4512875bad223765a5a32c82b09a4_7122872897984003318.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffff>4 Parça Set</color>\nYakındaki grup üyeleri Ay Tepkimeleri tetiklediğinde kuşanan karakter alandaysa 4sn boyunca Ay Parıltısı: Niyet etkisi kazanır: Ay Sembolü, İlk Parıltı/Yükselen Parıltı olduğunda 4sn boyunca Kritik Oranı %15/%30 artar.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Düşmanlar",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8543,
+        "name": "Yakın Çarpışma İzci Kara Kruvazörü",
+        "desc": "Deniz savaşının prensiplerini kara savaşlarına uygulayan, adeta \"karada giden silahlı bir gemi\" olan otonom bir makina.<br>İki ayaklı yapıya sahip bu yürüyen Kara Kruvazörleri, engebeli arazileri hızlıca geçerek kilit noktalara ulaşıp müttefiklerine üstünlük sağlayabilmesinden ötürü genellikle \"keşif\" amacıyla kullanılır. Yakın dövüş odaklı dönen bıçakları, düşmanlarına ölümcül hasar vermelerini ve çalılıklarla diğer engelleri parçalayarak yolu açmalarını sağlar. Bu sayede diğer birliklerinin yoğun bitki örtüsünde bile kolayca hareket edebilmesine olanak tanır.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/a970b86bbe00a82cf8f293389d5ff95b_1977622271480835471.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8542,
+        "name": "Yakın Çarpışma Taarruz Kara Kruvazörü",
+        "desc": "Deniz savaşının prensiplerini kara savaşlarına uygulayan, adeta \"karada giden silahlı bir gemi\" olan otonom bir makina.<br>Paletli Hat Hareket Mekanizmaları ile donatılmış bu Kara Kruvazörleri, genellikle düşman mevzilerine baskın yapmak için kullanılır. Üstün yük taşıma kapasiteleri ve arazideki hareket kabiliyetleri sayesinde, ağır zırhlarına ve teçhizatlarına rağmen çamur veya karla kaplı arazilerden geçebilirler. Yakın çatışma Kara Kruvazörleri, dizili haldeki düşman savunma hatlarına yaklaştığında dönen bıçaklar çıkarır. Bu durumda çoğu düşman saldırılarını onlara yoğunlaştırır ve böylece diğer birliklere ateş güçlerini kullanma fırsatı doğar...",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/2f723b9c14015889cf90c4ea9ba9f7f1_3617617454391174030.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8547,
+        "name": "Gelişmiş Çok Amaçlı Taarruz Kara Kruvazörü",
+        "desc": "Son teknoloji, üretim maliyeti ve hücuma kalkma gücünün dengelendiği bu seçkin Kara Kruvazörü, her türlü muharebe düzenine karşı etkili bir güç uygular ve ön cephenin temel dayanağını oluşturur.<br>Çok amaçlı saldırı teçhizatı, çok namlulu otomatik silahlar ve yakın mesafe çatışma döner bıçaklarını bir araya getirerek her menzildeki düşmanla başa çıkabilir. Kollarındaki ağır obüsler ise siperleri yerle bir ederek savunmacıların tahkimatlardan faydalanmasını engeller. Fatui ve Kraliyet Harp Akademisinin ortak savaş doktrinine göre, bu Kara Kruvazörleri taarruz esnasında tüm yakın birlikler tarafından desteklenmeli ve düşman hatlarında hızla bir gedik açmalıdır. Böylece düşman savunma hatlarını tamamen çökertecek derinlemesine takip saldırılarının yolu açılır...",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/54e4cf08765006b4b7da7b044eff26d4_4755722916967116999.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8548,
+        "name": "Gelişmiş Çok Amaçlı İzci Kara Kruvazörü",
+        "desc": "İleri teknoloji, üretim maliyeti ve hücuma kalkma gücünün dengelendiği bu seçkin Kara Kruvazörü, her türlü muharebe düzenine karşı etkili bir güç uygular ve ön cephenin temel dayanağını oluşturur.<br>Çok amaçlı keşif silahları hem uzun hem de kısa menzilli çatışmalar için tasarlanmıştır. Bu silahlar keşif Kara Kruvazörü birliklerine sadece liderlik etmekle kalmaz, aynı zamanda yüksek yoğunluklu çatışmalarda Çok Amaçlı Taarruz Kara Kruvazörlerine, hendekleri aşmaktan düşman mevzilerini imha etmeye kadar uzanan bir destek sağlar. Bu Kara Kruvazörü türü, derinlemesine hücumlarda öncü birliklerle birlikte hareket edebilir, ardından kanatlara doğru açılarak düşman hatlarının gerisindeki önemli hedeflere hızla saldırabilir.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/8110d092b967f568543c54c0cde78f16_3252903354657259556.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8549,
+        "name": "Gelişmiş Ateş Desteği Yer Etkili Kara Kruvazörü",
+        "desc": "İleri teknoloji, üretim maliyeti ve hücuma kalkma gücünün dengelendiği bu seçkin Kara Kruvazörü, her türlü muharebe düzenine karşı etkili bir güç uygular ve ön cephenin temel dayanağını oluşturur.<br>Yüksek verimli jet motorları donatılmasıyla birlikte bu Yer Etkili Kara Kruvazörü, önemli miktarda silah taşıma kapasitesine kavuşmuş ve bu sayede savaş alanının herhangi bir noktasına hızla ateş gücü ulaştırabilir hale gelmiştir. Bu nedenle, Fatui ve Kraliyet Harp Akademisinin ortak savaş doktrinlerinde bu araçların, büyük ölçekli savaşlarda düşman atılımlarına ve karşı saldırılarına karşı savunma yapan ve savaşın iyi gitmesi durumunda fırsatları değerlendiren bir \"Hızlı Tepki Gücü\" olarak örgütlenmesi öngörülmüştür. Elbette, bu tip tüm Kara Kruvazörleri bağımsız olarak görev yapabilir ve uzun görevlerde küçük bir birliğin temelini oluşturarak farklı Fatui birimlerinin ateş gücünü en üst düzeye çıkarabilir...",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/b599f1aec012ea4217093ee3835a5634_715119045354053191.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "RichText",
+        "text": "Kuuvahki kullanırken, Elektrik Yüklü veya Ay Yüklü tepkimeleriyle saldırıya uğrayarak durdurulabilirler.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8522,
+        "name": "Demir Yumruk Ördek",
+        "desc": "Hurda metal ve mekanik rulmanlardan yapılmış, tuhaf şekilli bir Kuuvahki cihazı. Yaratıcısının tercihleri doğrultusunda kısmen bir \"ördeği\" andırıyor gibi duruyor.<br>Ürettiği güç ve hasara karşı direnci, Fatui'nin en son teknoloji savaş silahlarıyla boy ölçüşebilir nitelikte... Ama yine de, rakiplerini yalnızca çok ama çok sert bir şekilde yumruklayabilen bir oyuncak ördekten öteye geçemiyor. Bir yaratıcının tercihleri, yaratılan eserin görünümünü büyük ölçüde belirler. Zira kil, çömlekçinin onu hangi kalıplarda şekillendireceğini sorgulayacak yetkiye sahip değildir. Ayın altındaki dünya, insanların uzun zamandır kanıksadığı bir biçime sokulmuş olsa da ilk sakinlerinin gözünde bu biçim, yaratıcısının tuhaf tercihleriyle şekillendirilmiş o garip ördeğe benziyor olmalı.<br>Mavi saçlı hizmetçi, Krumkake Atölyesinin hanımına böyle bir şey söylemeyecektir elbette. Ne de olsa ördekler, özellikle dünyanın mevcut haliyle karşılaştırıldığında oldukça sevimli canlılardır.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/388b0ed1e96b283c14473f75b011db88_8370339134688120443.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "RichText",
+        "text": "Damgalama Cihazları'nın devreleri onları yok ederek veya Ay Yüklü ya da Elektrik Yüklü tepkimeleriyle hasar vererek bozulabilir. Bozulan cihazlar kontrolden çıkarak Demir Yumruk Ördek'e çarpar ve Tılsımına hasar verir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8551,
+        "name": "Raskolnikov",
+        "desc": "<p>Devasa Kuuvahki Deneysel Tasarım Bürosunda görevli Poruçik Raskolnikov, görevini makinadaki bir dişli gibi kusursuz yerine getirir, her emri sorgusuz sualsiz uygular, görevini sessizce ve titizlikle yapar. </p><p> </p>",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d585dd43c4fa7b46fb5210b6d3879b4d_6017099151770847084.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "RichText",
+        "text": "Raskolnikov'un kubbe kalkanı aktifken, Elektrik Yüklü ve Ay Yüklü tepkimeleri kalkanı kırmada özellikle etkilidir.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8526,
+        "name": "İhtişamlı Alev: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Ateş elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>En saldırgan huylu varlıklardan biri olarak bilinir. Dünyanın en soğuk bölgelerinde bile sönmeyen bir ateşle çevrilidir.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/6b66721103be10b1d4e58dfaaf92b23c_6576668016119121119.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9257,
+        "name": "Coşkun Akıntılar: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Su elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>Camı andıran şeffaf bedeni neredeyse tamamen su damlacıklarından oluşuyor. Türdeşlerine kıyasla uysal olmasına rağmen kışkırtıldığında çevresindeki suları anında jilet keskinliğinde bıçaklara dönüştürür ve bu bıçaklar davetsiz misafirlerin savunmalarını delip geçebilir.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/6cf91b3378c116077463a8d9daeeceff_6050276062843301041.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9258,
+        "name": "Saklı Bulut Kovalayan: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Rüzgar elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>Çevresinde esen rüzgar ona fazladan bir çift kanat sağlar. Neredeyse hiçbir zaman yerde ayak izi bırakmadığından rüzgarda yürüyen olarak da bilinir.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/11588b8edd7767a7ae1ccae4315d3d4c_8048516433292651902.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8524,
+        "name": "Işıltılı Cereyan: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Elektrik elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>En saldırgan huylu varlıklardan biri olarak bilinir. Çeliği bile toz edebilen yıldırımlara sanki hizmetkarlarıymış gibi hükmeder. Geçtiği her yer sanki yağmalanmış ve taş üstünde taş kalmamış bir felaket sahnesini andırır.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/fa7b73ab974d5834b1aa257f6b9a7d16_7342292965965227733.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8525,
+        "name": "Dolaşmış Sarmaşık: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Doğa elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>Bu varlığın, korulardaki bitki yaşamıyla muazzam bir bağı vardır. Rivayetlere göre Ay İlahicilerinden biri, vakti zamanında onların sayesinde orman diyarıyla bir anlaşma yapmış ve böylece bu topraklardaki tüm canlılarının dostu ve yoldaşı olmuş.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/cfce14fd9b9420aeb6757e61280a14c2_9152726391497310198.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8527,
+        "name": "Buz Sırça: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Buz elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>Donuk Gecenin Varisinin orijinal haline en yakın olan varlık olduğu söylenir. Buzlu sisler ve kristallerle aşılmaz duvarlar inşa eder ama belki de bunu yalnızca o kusursuz, kadim ışığı ayın altındaki dünyadan ayırmak için yapıyordur.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ve ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/c21a077075d6897d195d54bc0390ad6f_1337908270328760395.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9259,
+        "name": "Yaldızlı Güneş Parçası: Donuk Gecenin Varisi",
+        "desc": "Yüksek element yatkınlığına sahip zarif bir element yaşam formu. Uzun yıllar boyunca yoğun Toprak elementine maruz kalması, şu anki görünümünü almasına neden olmuş.<br>Vücudunun neredeyse tamamı birikmiş Toprak elementi katmanlarıyla sarılıdır ve boynuzları cilalanmış kehribar gibi parlar.<br>Uzak kuzeyde hâlâ yankılanan dualarda, Donuk Ayın lütfuyla doğduğu ve saf kaynak ile ilk parıltıyı sembolize ettiği anlatılır. Belki de bu yüzden soluk saflığının, semavi ışığın yedi rengiyle kirlenmesine tahammül edemiyor ve kendisine yaklaşan her canlıyı reddediyordur.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/87f27a1a8f951a23fb00ac49f685f132_694685967534875711.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "RichText",
+        "text": "Donuk Gecenin Varilerine kendileriyle aynı türdeki element saldırılarıyla veya Ay tepkimeleri kullanarak hasar vermek, onları aydınlatıp Gizli Hüzün durumundan çıkmaya zorlar",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8992,
+        "name": "Donuk Gecenin Efendisi",
+        "desc": "Göklerin Efendisi'nin uzun zaman önce dizginlediği kadim güçleri kullanan ve ayın soluk parıltısının altında dolaşan gururlu varlıklar.<br>Efsanelere göre bu zarif mistik yaratıklar, Donuk Ayın hâlâ döndüğü çağda doğmuş ve kutsal elçinin lütfu sayesinde gün ışığı tarafından kirletilmemişler. Günümüzde dahi, Donuk Ayın müritleri tarafından ölümlülerin ulaşamayacağı gizli ay yollarına çekilip bu dünyadan kaybolan kutsal yaratıklar olarak kabul edilirler. Ancak yüzyıllardır olduğu gibi hâlâ ayın gölgesinde dolanıp iki dünyanın arasındaki sınırdan geçerek felaketin göz diktiği toprakları ve orada yaşayanları korurlar, zira altın şehrin havarisine ettikleri ilk yemindir bu.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/20/05b75e6b154f76678eced6552292b73f_3150978062856346609.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9261,
+        "name": "Gizli Derinliklerin Lordu: Kabus Fısıldayan",
+        "desc": "Gizli derinliklerdeki yarıklarda sürünen, sessizce bu dünyayı izleyen bir Hiçlik yaratığı. Onun tekinsiz, yüzsüz formunun sadece bir yansıma olduğu, gerçek bedeninin ise saf Hiçlik enerjisinden oluşan şekilsiz bir kütle olarak var olduğu söylenir.<br>Bu dünyayı ele geçirmeye çalışan istilacılar dahi bir dereceye kadar onun kurallarına uymak zorundadır. Gökler yarılıp yeryüzünün tüm savunması çökmedikçe yıldızlardan gelen bu yabancılar dünyanın kıyısında dolanıp çılgınlıklarını bu aleme fısıldamaktan öteye geçemezler ve tüm içeri sızma girişimleri boşa çıkar... Peki ama bu istikrar ve düzen daha ne kadar sürebilir?",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/bf8401b584ec7b023aa77d4d8bd703a8_6063829097575374101.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9260,
+        "name": "Gizli Derinliklerin Balıkçısı",
+        "desc": "Gizli derinliklerdeki yarıklardan sızarak bu dünyanın ötesinden gelen bir Hiçlik yaratığı.<br>Uzun zaman önce kadim bir düşünür, insanları \"tüysüz iki ayaklılar\" olarak tanımlamış ve bu basit ifadeyle insanoğlunu hayvanlardan ayırt edip onların üstünlüğünü vurgulamıştı. Sessiz kozmik boşluğun tüy yerine pullarla kaplı ve kanca gibi gagalarıyla gezegenlerden biyokütle çeken bu ölümsüz avareleri, bir açıdan bu basit \"insan\" tanımına uyuyor aslında.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/520002e9d82b00c13ac55a8d671a30e9_4843675415990063934.png",
+        "displayStyle": "card",
+        "menuId": 7
+      },
+      {
+        "type": "RichText",
+        "text": "Ay Yüklü tepkimeleri kalkanı kırmada özellikle etkilidir.",
+        "alignment": "center"
+      }
+    ],
+    "baseInfo": [
+      {
+        "key": "İsim",
+        "value": [
+          {
+            "type": "RichText",
+            "text": "Ay Tepkimeleri"
+          }
+        ]
+      },
+      {
+        "key": "Yayımlanığı Sürüm",
+        "value": [
+          {
+            "type": "RichText",
+            "text": "5.8"
+          }
+        ]
+      },
+      {
+        "key": "Tür",
+        "value": [
+          {
+            "type": "RichText",
+            "text": "Savaş Mekaniği"
+          }
+        ]
+      },
+      {
+        "key": "Alakalı Girdiler",
+        "value": [
+          {
+            "type": "CustomEntry",
+            "epId": 5654,
+            "name": "Hasar Hesaplama Formülü",
+            "desc": "<p>Hasar Hesaplama Formülü, hasarın içerdiği bütün unsurların hesaplanmasıdır. Birçok şeyin dikkate alınması gerektiği için hasar hesaplaması karmaşık bir işlemdir.</p>",
+            "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/11/11/147527911/d1950ded91dcb0da36a3582cf965af9c_7493256191837258183.png",
+            "amount": 1
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 5206,
+            "name": "Element Tepkimeleri",
+            "desc": "<p><span style=\"color: rgba(255, 255, 255, 0.45)\">Element Tepkimeleri, Genshin Impact'in savaş sisteminin en önemli parçasını temsil eder. Bu tepkimeleri anlamak ve bunlarda ustalaşmak, kişinin savaştaki yeterliliğini büyük ölçüde artırabilir. </span></p><p><span style=\"color: rgba(255, 255, 255, 0.45)\">Element Tepkimelerini tetiklerken göz önünde bulundurulması gereken aura, tetikleme, gecikmek vb. gibi birçok faktör vardır. Element Ölçme Teorisi ve Dahili Bekleme Süreleri, oyuncuların Element Tepkimelerin arkasındaki karmaşıklığı anlamalarına yardımcı olmak için önemli bir rol oynamaktadır.</span></p>",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/03/18/e03d84da04797c0ad0d6bd99c0d6ed57_8218276776082843931.png",
+            "amount": 1
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 8367,
+            "name": "Element Tepkimesi: Ay Yüklü",
+            "desc": "<color=#FFE14BFF>Elektrik</color> ile <color=#FFE14BFF>Su</color> elementleri karşılaştığı ve bazı diğer koşullar karşılandığı zaman özel bir <color=#FFE14BFF>Ay Yüklü</color> tepkimesi meydana gelir ve bir şimşek bulutu oluşur. Bu bulut, <color=#FFE14BFF>Elektrik</color> ve <color=#FFE14BFF>Su</color> elementlerinin her ikisinden de etkilenen yakındaki hedeflere yıldırımlar fırlatarak Elektrik Hasarı verir.<br>Bu Hasar, Kritik Vuruş tetikleyebilir ve verilen Hasar, tepkime sırasında element uygulayan tüm karakterlere göre belirlenir.",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/1ef525b101a31611b9fe2cc1b0a59aa8_5399817270232465212.png",
+            "amount": 1
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 9267,
+            "name": "Element Tepkimesi: Ay Kristalleşmesi",
+            "desc": "<color=#FFE14BFF>Toprak</color> ile <color=#FFE14BFF>Su</color> birleştiğinde ve diğer birtakım koşullar sağlandığında özel bir <color=#FFE14BFF>Ay Kristalleşmesi</color> tepkimesi meydana gelir ve hedefin yakınında üç Ay Akıntısı oluşur.",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/1ef525b101a31611b9fe2cc1b0a59aa8_5399817270232465212.png",
+            "amount": 1
+          },
+          {
+            "type": "CustomEntry",
+            "epId": 8781,
+            "name": "Element Tepkimesi: Ay Çiçeklenmesi",
+            "desc": "<color=#FFE14BFF>Doğa</color> elementi <color=#FFE14BFF>Su</color> elementi ile birleştiğinde ve diğer bazı koşullar karşılandığında özel <color=#FFE14BFF>Ay Çiçeklenmesi</color> tepkimesi meydana gelir. Standart Çiçeklenme tepkimesi etkilerinin yanı sıra bu tepkime aynı zamanda gruba <color=#FFE14BFF>\"Taze Çiy\"</color> kazandırır.<br>Belirli karakterler <color=#FFE14BFF>\"Taze Çiy\"</color> tüketerek veya Yeteneklerini kullanarak düşmanlara Ay Çiçeklenmesi Hasarı verebilir. Bu Hasar, Kritik Hasar tetikleyebilir.",
+            "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/1ef525b101a31611b9fe2cc1b0a59aa8_5399817270232465212.png",
+            "amount": 1
+          }
+        ],
+        "isMaterial": true
+      }
+    ]
+  }
+}
