@@ -5,7 +5,7 @@
   "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/03/15/205556113/2cef40e6f403bf4910e369b8d9372ad1_1187029270189760893.png",
   "menuId": 14,
   "menuName": "Tutorial",
-  "version": 1784822728,
+  "version": 1796319551,
   "components": {
     "baseInfo": [
       {
@@ -78,6 +78,779 @@
       }
     ],
     "customize": [
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Overview",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "With the introduction of Ineffa in version 5.8 and the Nod-Krai region in version Luna I, Lunar Reactions were also introduced. These are related not to the elements, but to a more ancient and purer energy.\nIn the game's combat interface, the damage numbers for Lunar Reactions are distinguished by appearing slightly tilted with a silver-colored base.\nSimilar to Elemental Reactions, they scale with the level and Elemental Mastery of the character(s) triggering them, and their damage is not increased by general DMG Bonuses or Elemental DMG Bonuses (e.g., Furina's DMG Bonus, or the Elemental DMG Bonus from a Goblet of Eonothem). However, unlike Elemental Reactions, they are capable of landing critical hits.\nThere are three types of Lunar Reactions: Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize, which respectively replace and enhance the Transformative Reactions Electro-Charged, Bloom, and Crystallize when the corresponding Moon Wheel character is in the party. Lunar-Charged retains the mechanics of Electro-Charged while dealing Lunar-Charged DMG instead; Lunar-Bloom enables certain attacks and abilities to deal Lunar-Bloom DMG without affecting the behavior of Dendro Cores; Lunar-Crystallize generates Moondrifts instead of Crystallize Shards, while still counting as obtaining one for related effects."
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Lunar-Charged",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Lunar-Charged replaces Electro-Charged. Upon activation, thunderclouds form above enemies affected by both Hydro and Electro.\nThese clouds strike every 2 seconds, and disappear 4 seconds after the enemy is no longer affected by both elements.\nDamage is calculated based on the stats of the characters involved — however, contributions are weighted unevenly. After calculating each individual value, the highest is taken, and half of the second, plus one-twelfth of the third and fourth, are added. A character's participation in Thundercloud damage depends on whether they have applied their element within the last 5 seconds."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Thundercloud Final Lunar-Charged DMG =</color>\n<color=#ffffffd9>= Highest DMG + (1/2 × 2nd) + (1/12 × 3rd) + (1/12 × 4th)</color>\n<color=#ffffffd9>Individual Lunar-Charged DMG =</color>\n<color=#ffffffd9>= 180% × Character LVL Multiplier × (1 + Base DMG Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus % + DMG Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Electro RES Multiplier % × (100% + [CRIT DMG %])</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "In addition to the Thundercloud damage, Direct Lunar-Charged DMG also exists.\nThis version has a larger Reaction Multiplier and is triggered by specific abilities that replace the Character LVL Multiplier with a predefined Property."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Direct Lunar-Charged DMG =</color>\n<color=#ffffffd9>= 300% × Property × (1 + Base DMG Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus % + DMG Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Electro RES Multiplier % × (100% + [CRIT DMG %])</color>\n<color=#ffffffd9>Direct Lunar-Charged DMG Properties</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Ascension passive</color>\nIf there are thunderclouds created by Lunar-Charged reactions nearby when <color=#ffd780>Birgitta</color> unleashes Discharge attacks, she will initiate an additional attack, dealing <color=#ffacff>AoE Electro DMG</color> equal to <color=#ffffff73>65% of Ineffa's ATK. This</color> DMG is considered Lunar-Charged DMG.\n<color=#ffffffd9>2nd Constellation</color>\nAfter the Elemental Burst <color=#ffd780>Supreme Instruction: Cyclonic Exterminator</color> hits opponents, it will inflict the Punishment Edict status on one of those hit opponents: After a brief delay, or when this opponent is attacked, nearby opponents will take <color=#ffacff>AoE Electro DMG</color> equal <color=#ffffff73>to 300% of Ineffa's ATK. T</color> his DMG is considered Lunar-Charged DMG.\n<color=#ffffffd9>6th Constellation</color>\nWhen Ineffa is affected by the Carrier Flow Composite effect, she will deal <color=#ffacff>AoE Electro DMG</color> equa <color=#ffffff73>l to 135% of her ATK t</color> o opponents in the current active character's vicinity after nearby thunderclouds release bursts of lightning at opponents. This DMG is considered Lunar-Charged DMG. The aforementioned effect can trigger once every 3.5s.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
+        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Burst</color>\nFlins unleashes the true power of his lamp, dealing <color=#ffacff>AoE Electro DMG</color> a <color=#ffffff73>nd, after a short delay, dealing 2 instances of middle-phase (16.24%~29.23% ATK) and 1 instance of final-phase</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(116.93%~210.47% ATK), all of which are considered Lunar-Charged DMG.</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: Flins's Skill is enhanced: If there are thunderclouds nearby, Flins will deal an additional 2 instances of middle-phase Lunar-Charged</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>.</color>\n<color=#ffffff73>After using the special Elemental Skill</color> <color=#ffd780>Northland Spearstorm</color> <color=#ffffff73>, Flins's Elemental Burst</color> <color=#ffd780>Ancient Ritual: Cometh the Night</color> <color=#ffffff73>will be replaced with the special Elemental Burst</color> <color=#ffd780>Thunderous Symphony</color> <color=#ffffff73>for the next 6s.</color>\n<color=#ffd780>Thunderous Symphony</color>\n<color=#ffffff73>Consume less Elemental Energy to unleash a special Elemental Burst. Flins deals a single instance of</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(71.46%~128.62% ATK) that is considered Lunar-Charged DMG.</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: Flins's Skill is enhanced: If there are thunderclouds nearby, Flins will deal an additional instance of Lunar-Charged</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(103.94%~187.08% ATK).</color>\n<color=#ffffffd9>2nd Constellation</color>\nFor the next 6s after using the special Elemental Skill <color=#ffd780>Northland Spearstorm</color> , when Flins's next Normal Attack hits an opponent, it will deal an additio <color=#ffffff73>nal 50% of Flins's ATK as</color> <color=#ffacff>AoE Electro DMG</color> . This DMG is considered Lunar-Charged DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd780>Gravity Ripple</color> .\nWhile <color=#ffd780>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating Gravity. 20 <color=#ffd780>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd780>Gravity</color> , and it will be removed when the duration of <color=#ffd780>Gravity</color> <color=#ffd680>Ripple</color> ends.\nOnce <color=#ffd780>Gravity</color> is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumula <color=#ffffff73>ted the most</color> <color=#ffd680>Gravity</color> <color=#ffffff73>for Columbina is Lunar-Charged,</color> <color=#ffd680>Gravity Interference</color> <color=#ffffff73>will deal a single instance of</color> <color=#ffacff>Electro AoE DMG</color> <color=#ffffff73>(4.7%~8.47% Max HP). This D</color> MG is considered Lunar-Charged DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Lunar-Crystallize",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "After Geo meets Hydro, three Moondrifts will appear. After triggering 3 times the Crystallize reaction, the three Moondrifts will initiate Moondrift Harmony, which deals Lunar-Crystallize DMG to nearby opponents. That means three simultaneous Geo attacks, that will take the enemy on which the third Crystallize reaction was triggered as target. If another Crystallize reaction is triggered far enough from the Moondrifts, more of them will be created without destroying the previous ones.\nLunar-Crystallize is similar to Lunar-Charged. While the Individual Lunar-Charged DMG Formula uses a 180% multiplier, and the Direct Lunar-Charged DMG Formula uses 300%, the Lunar-Crystallize DMG Formula uses 96% and 160% respectively."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moondrifts Lunar-Crystallize DMG =</color>\n<color=#ffffffd9>= 96% × Character LVL Multiplier × (1 + Base DMG Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus % + DMG Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Geo RES Multiplier % × (100% + [CRIT DMG %])</color>\n<color=#ffffffd9>Direct Lunar-Crystallize DMG =</color>\n<color=#ffffffd9>= 160% × Property × (1 + Base DMG Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus % + DMG Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Geo RES Multiplier % × (100% + [CRIT DMG %])</color>\n<color=#ffffffd9>Direct Lunar-Crystallize DMG Properties</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd680>Gravity Ripple</color> .\nWhile <color=#ffd680>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating <color=#ffd680>Gravity</color> . 20 <color=#ffd680>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd680>Gravity</color> , and it will be removed when the duration of <color=#ffd680>Gravity Ripple</color> ends.\nOnce <color=#ffd680>Gravity</color> is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina is Lunar-Crystallize, <color=#ffd680>Gravity Interference</color> <color=#ffffff73>will deal a single instance of</color> <color=#ffe699>Geo AoE DMG</color> <color=#ffffff73>(8.82%~15.88% Max HP). T</color> his DMG is considered Lunar-Crystallize DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nSummoning a shadow of her former powers, she switches to the <color=#ffd680>Lunar Phase Shift</color> mode. The Elemental Skill <color=#ffd680>Heaven and Earth Made Manifest</color> will be converted to the Elemental Skill <color=#ffd680>Spirit Steed's Stride</color> : When Zibai has at least 70 <color=#ffd680>Phase Shift Radiance</color> , she can consume 70 <color=#ffd680>Phase Shift Radiance</color> to unleash <color=#ffd680>Spirit Steed's Stride</color> and cause two instances of <color=#ffe699>Geo DMG</color> . The second instance will be <color=#ffffff73>considered Lunar-Crystallize Reaction DMG (140.97%~253.74% DEF).</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: While in the</color> <color=#ffd680>Lunar Phase Shift</color> <color=#ffffff73>mode, when Zibai performs Normal Attacks, the fourth attack will deal an additional instance of</color> <color=#ffe699>Geo DMG</color> <color=#ffffff73>, which is considered Lunar-Crystallize Reaction DMG (29.46%~53.02% DEF).</color>\n<color=#ffffffd9>Elemental Burst</color>\nZibai operates the Jadelight Canopy, dealing two instances of <color=#ffe699>Geo DMG</color> , with the second damage instance being considered Lunar-Crystallize Reaction DM <color=#ffffff73>G (177.74%~319.94% DEF).</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nIf there are Moondrifts nearby, Lumi will deal <color=#ffe699>AoE Geo DMG</color> to nearby enemies, which will be considered Lunar-Crystallize Reaction DMG (100.0%~180.0% DEF).\nAfter continuous tapping her Elemental Skill or Normal Attack, a full-bellied Lumi will strike in her <color=#ffd780>Ultimate Power Form</color> , dealing an especially powerful instance of <color=#ffe699>AoE Geo DMG</color> that is considered Lunar-Crystallize Reaction DMG (400.0%~720.0% DEF), switching to <color=#ffd680>Standard Power Form</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Lunar-Bloom",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Lunar-Bloom DMG is a form of direct damage, distinct from Bloom and from Dendro Cores.\nWhen Dendro and Hydro react, instead of the usual \"Bloom\" animation, \"Lunar-Bloom\" appears — creating a regular Dendro Core and granting a stack of Verdant Dew to the team.\nThese stacks appear as a symbol of three small moons below the party icons on the mid-right side of the screen.\nEach stack takes 2.5 seconds to fully charge before the next begins charging, up to three stacks in total.\nIf another Lunar Bloom is triggered before the current stack completes, the next one will begin charging immediately after.\nBefore reaching 3 stacks, some may remain partially filled, but when consumed, only fully charged stacks are used.\nAny partial progress is preserved as long as the Lunar Bloom Enabler remains there.\nThe Dendro Cores created by Lunar-Bloom behave identically to normal Bloom Cores — they may detonate naturally, become Nilou’s Bountiful Cores, or trigger Hyperbloom or Burgeon when infused with Electro or Pyro.\nIn all cases, their damage remains Transformative Reaction DMG without any change.\nJust like Direct Lunar-Charged DMG, Lunar-Bloom DMG uses a predefined Property from the triggering character.\nHowever, its Reaction Multiplier is 100%, allowing it to be effectively ignored in the formula."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Lunar-Bloom DMG =</color>\n<color=#ffffffd9>= Property × (1 + Base DMG Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus % + DMG Bonus %)</color>\n<color=#ffffffd9>× Enemy Dendro RES Multiplier % × (100% + [CRIT DMG %])</color>\n<color=#ffffffd9>Lunar-Bloom DMG Properties</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nIf hold, can be unleashed when you have at least 1 Verdant Dew. Lauma consumes all Verdant Dew and intones a Hymn of Eternal Rest, dealing one regular instance of <color=#99ff88>AoE Dendro DMG</color> and another instance of <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>that is considered Lunar-Bloom DMG (152%~273.6% Elemental Mastery Per Verdant Dew).</color>\n<color=#ffffffd9>6th Constellation</color>\nWhen the <color=#ffd680>Frostgrove Sanctuary</color> at <color=#ffffff73>tacks opponents, it will deal 1 additional instance of</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 185% of Lauma's Elemental Mastery. This DMG is considered Lunar-Bloom DMG.</color>\n<color=#ffffff73>When Lauma uses a Normal Attack while she has</color> <color=#ffd680>Pale Hymn</color> <color=#ffffff73>stacks, she will consume 1 stack to convert this to deal</color> <color=#99ff88>Dendro DMG</color> <color=#ffffff73>equal to 150% of her Elemental Mastery. T</color> his DMG is considered Lunar-Bloom DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nWhen in the <color=#ffd680>Shadow Dance</color> state caused by her Elemental Skill <color=#ffd680>Senet Strategy: Dance of a Thousand Nights</color> , if you have at least 1 Verdant Dew, Nefer's Charged Attacks will be replaced with the special Charged Attack <color=#ffd680>Phantasm Performance</color> , which will not consume Stamina.\nNefer summons shades of herself to perform Coordinated Attacks against enemies. Nefer and the shades will deal 2 and 3 stages of <color=#99ff88>AoE Dendro DMG</color> respec <color=#ffffff73>tively. DMG dealt by the shades is considered Lunar-Bloom DMG (96%~172.8% EM, 96%~172.8% EM, 128%~230.4% EM).</color>\n<color=#ffffffd9>6th Constellation</color>\nWhen Nefer unleashes <color=#ffd680>Phantasm Performance</color> , the second stage of DMG dealt by herself will b <color=#ffffff73>e converted to deal</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 85% of her Elemental Mastery. Additionally, when the attacks from</color> <color=#ffd680>Phantasm Performance</color> <color=#ffffff73>end, an extra instance of</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 120% of Nefer's Elemental Mastery will be dealt. All of the aforementioned DMG is considered</color> Lunar-Bloom DMG dealt by <color=#ffd680>Phantasm Performance</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Charged Attack</color>\nConsumes a certain amount of Stamina to deal <color=#80c0ff>AoE Hydro DMG</color> after a short casting time.\nIf you have at least 1 Verdant Dew, Columbina's Charged Attacks will be replaced with the special Charged Attack <color=#ffd680>Moondew Cleanse</color> , which will not consume Stamina: Consume 1 Verdant Dew to deal 3 instances of <color=#99ff88>AoE Dendro DMG</color> to opponents in front. This <color=#ffffff73>DMG is considered Lunar-Bloom DMG (1.51%~2.72% Max HP ×3).</color>\n<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd680>Gravity Ripple</color> .\nWhile <color=#ffd680>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating <color=#ffd680>Gravity</color> . 20 <color=#ffd680>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd680>Gravity</color> , and it will be removed when the duration of <color=#ffd680>Gravity Ripple</color> ends.\nOnce Gravity is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina is Lunar-Bloom, <color=#ffd680>Gravity Interference</color> will fire 5 Moondew Sigils at surrounding opponents, dealing <color=#99ff88>Dendro DMG</color> . This DM <color=#ffffff73>G is considered Lunar-Bloom DMG (1.41%~2.53% Max HP ×5).</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Base Damage Multiplier",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers the Electro-Charged reaction, it will be converted into the Lunar-Charged reaction, with every 100 ATK that Ineffa has increasing Lunar-Charged's Base DMG by 0.7%, up to a maximum of 14%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
+        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers an Electro-Charged reaction, it will be converted into the Lunar-Charged reaction, with every 100 ATK that Flins has increasing Lunar-Charged's Base DMG by 0.7%, up to a maximum of 14%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a Bloom reaction is triggered by a party member, it will be converted into the Lunar-Bloom reaction, with every point of Elemental Mastery that Lauma has increasing Lunar-Bloom's Base DMG by 0.0175%, up to a maximum of 14%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Bloom reaction, it will be converted into the Lunar-Bloom reaction, with every point of Elemental Mastery that Nefer has increasing Lunar-Bloom's Base DMG by 0.0175%, up to a maximum of 14%.\n<color=#ffffffd9>2nd Constellation</color>\nEnhances the effects of the Ascension Talent <color=#ffd680>A Wager of Moonlight</color> : Extends <color=#ffd680>Veil of Falsehood</color> 's duration by 5s, and increases its stack limit to 5, as well as causing <color=#ffd680>Phantasm Performance</color> to deal up to 140% of its original DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers an Electro-Charged, Bloom, or Hydro-Crystallize reaction, it will be converted into a Lunar-Charged, Lunar-Bloom, or Lunar-Crystallize reaction respectively. Lunar Reaction DMG inflicted by party members gain a Base DMG increase based on Columbina's Max HP. For every 1,000 points of Max HP, the Base DMG of Lunar reactions is increased by 0.2%, up to a maximum of 7%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Hydro Crystallize reaction, it will be converted into the Lunar-Crystallize reaction, with every 100 DEF that Zibai has increasing Lunar-Crystallize's Base DMG by 0.7%, up to a maximum of 14%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Hydro Crystallize reaction, it will be converted into the Lunar-Crystallize reaction, with every 100 DEF that Linnea has increasing Lunar-Crystallize's Base DMG by 0.7%, up to a maximum of 14%.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "EM Bonus",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "This EM Bonus formula is used by all the Lunar Reaction formulas:"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>[ (6 × EM) / (EM + 2000) ]</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "DMG Bonus Multiplier",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "All multiplicative increases are included here, such as Reaction DMG Multiplier and specific DMG Multipliers."
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Moonsign Resonance</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "When <color=#ffd680>Moonsign: Ascendant Gleam</color> is active, and non-Moonsign characters use their Skills or Bursts, this multiplier can be increased by up to 36% in total.\nThe increase depends on the element of the character activating their Skill or Burst, and on the corresponding stat:\nHydro: +0.6% per 1000 Max HP\nPyro / Electro / Cryo: +0.9% per 100 ATK\nGeo: +1% per 100 DEF\nAnemo / Dendro: +2.25% per 100 EM"
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Characters</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7852,
+        "name": "Ineffa",
+        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen Ineffa activates her Optical Flow Shield Barrier, all nearby party members will gain the Carrier Flow Composite effect for 20s: Increases Lunar-Charged DMG by 2.5% for every 100 ATK that Ineffa has, up to a maximum of 50%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
+        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Ascension passive</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> : Lunar-Charged reactions triggered by Flins will deal an additional 20% DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8397,
+        "name": "Aino",
+        "desc": "A genius mechanic and inventor from Nod-Krai who loves interesting machines and sweet treats.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\nFor the next 15s after using the Elemental Burst <color=#ffd680>Precision Hydronic Cooler</color> , DMG from nearby active characters' Electro-Charged, Bloom, Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize reactions is increased by 15%.\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : DMG from the aforementioned reactions will be further increased by 20%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 37,
+        "name": "Mona",
+        "desc": "A mysterious young astrologer who proclaims herself to be \"Astrologist Mona Megistus,\" and who possesses abilities to match the title. Erudite, but prideful.",
+        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen any of your own party members hits an opponent affected by an Omen, Lunar-Charged DMG and Lunar-Crystallize DMG increase by 15%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 3609,
+        "name": "Baizhu",
+        "desc": "<p>The owner of Bubu Pharmacy, who is rarely seen without the white snake named Changsheng. His medicinal knowledge is encyclopedic, and his personal intrigues subtle. </p>",
+        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/05599650d7f42e1c4adde373de6b297d_8001303176243726128.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4th Ascension passive</color>\nCharacters who are healed by <color=#ffd680>Seamless Shields</color> will gain the Year of Verdant Favor effect: Each 1,000 Max HP that Baizhu possesses that does not exceed 50,000 will increase their Lunar-Bloom DMG by 0.7%. This effect lasts 6s.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 7627,
+        "name": "Ifa",
+        "desc": "A vet from the Flower-Feather Clan who cherishes the life he leads alongside all manner of living things — people, animals, you name it.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Ascension passive</color>\nWhen Ifa is in the Nightsoul's Blessing state, every 1 Nightsoul point out of the total in his entire party will grant him 1 <color=#ffd680>Rescue Essentials</color> point. Each <color=#ffd680>Rescue Essentials</color> point Ifa has will increase the Swirl and Electro-Charged DMG dealt by nearby party members by 1.5%, and their Lunar-Charged DMG dealt by 0.2%. Max 150 points. These points will be cleared when his Nightsoul's Blessing state ends.\n<color=#ffffffd9>2nd Constellation</color>\nWhen Ifa is in the Nightsoul's Blessing state, every Nightsoul point the party has above a total of 60 will grant Ifa 4 additional <color=#ffd680>Rescue Essentials</color> points. Additionally, Ifa's <color=#ffd680>Rescue Essentials</color> limit is increased by 50.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>2nd Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Bloom DMG is increased by 40%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Skill</color>\nEach stack of <color=#ffd680>Veil of Falsehood</color> increases the DMG dealt by Nefer's <color=#ffd680>Phantasm Performance</color> by 8%. The initial maximum number of stacks is 3, with each stack lasting for 9s (each stack's duration is counted independently).",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Burst</color>\nHills and tides unite under the silver light of a pristine new moon. Temporarily transforms the surrounding terrain into Lunar Domain, dealing <color=#80bfff>AoE Hydro DMG</color> . When current active characters are within the Lunar Domain, Lunar Reaction DMG inflicted by all party members will increase.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nEach time you switch to the <color=#ffd680>Lunar Phase Shift</color> mode, the first <color=#ffd680>Spirit Steed's Stride</color> 's 2nd-hit Lunar-Crystallize Reaction DMG is increased by 220%.\n<color=#ffffffd9>2nd Constellation</color>\nWhen in the <color=#ffd680>Lunar Phase Shift</color> mode, all nearby party members' Lunar-Crystallize Reaction DMG is increased by 30%.\n<color=#ffffffd9>Weapons</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8299,
+        "name": "Fractured Halo",
+        "desc": "A spinning mechanical blade produced by the Clink-Clank Krumkake Craftshop that seems to hide secrets from a bygone era...",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/6f0271a3d35033b8ec7260faa56b8cc1_2090404062568539078.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "If the equipping character creates a Shield while this effect is active, they will gain the Electrifying Edict effect for 20s: All nearby party members deal <color=#37ffff>40%/50%/60%/70%/80%</color> more Lunar-Charged DMG.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8517,
+        "name": "Blackmarrow Lantern",
+        "desc": "A lantern that emits a faint, ghostly glow, contained by a midnight-black alloy that resembles interlocking bones. It is said to have once been revered as a precious treasure by a certain secret organization.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/fca1d073841a27aa921fb0cdadcc1814_4456705496709264629.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Lunar-Bloom DMG is increased by <color=#37ffff>12%/15%/18%/21%/24%</color> . Moonsign: Ascendant Gleam: Lunar-Bloom DMG is increased by an additional <color=#37ffff>12%/15%/18%/21%/24%</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8514,
+        "name": "Prospector's Shovel",
+        "desc": "A polearm that appears to have been crafted from a metal agricultural tool. At first glance, it could not look more ordinary, yet its discreet design hides fittings that are both lavish and undeniably exquisite.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/02b62205aa9b8bbf8db3f7dfd81c2722_4251757494889514703.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "Lunar-Charged DMG is increased by <color=#37ffff>12%/15%/18%/21%/24%</color> . Moonsign: Ascendant Gleam: Lunar-Charged DMG is increased by an additional <color=#37ffff>12%/15%/18%/21%/24%</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8838,
+        "name": "Bloodsoaked Ruins",
+        "desc": "A long spear tainted black by unrelenting battle, it shines with an ethereal glow beneath the ghostly blue light of lantern-fire.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/f842bb3bf454987301dd1bedd3be0c06_372682473601768051.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "For 3.5s after using an Elemental Burst, the equipping character's Lunar-Charged DMG dealt to opponents is increased by <color=#37ffff>36%/48%/60%/72%/84%</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8836,
+        "name": "Nightweaver's Looking Glass",
+        "desc": "A mirror crafted from flawless silver that is said to have witnessed the birth of the Moon Maiden. It is seen as a relic of unrivalled provenance by the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d28b849e0abef976114ea7ecef92960e_4616051474368823347.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "When the equipping character's Elemental Skill deals Hydro or Dendro DMG, they will gain Prayer of the Far North. When nearby party members trigger Lunar-Bloom reactions, the equipping character gains New Moon Verse. When both Prayer of the Far North and New Moon Verse are in effect, all nearby party members' Lunar-Bloom DMG is increased by <color=#37ffff>40%/50%/60%/70%/80%</color> . This effect cannot stack. The aforementioned effects can be triggered even if the equipping character is off-field.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10547,
+        "name": "Golden Frostbound Oath",
+        "desc": "A longbow carved from ancient whitewood, once, in ages past, wielded by the Jack Frost King of the northern lands.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/56dfea855cb96781fc3fa4409463e523_641344848709162695.png",
+        "displayStyle": "card",
+        "menuId": 4
+      },
+      {
+        "type": "RichText",
+        "text": "When the equipping character's Elemental Skill or Lunar-Crystallize attacks hit opponents, gain the Frost Fae's Favor effect for 6s: Lunar-Crystallize Reaction DMG increases by <color=#36ffff>40%/50%/60%/70%/80%</color> . While this effect is active, if there are Moondrifts near the equipping character, all other nearby party members will gain the Frost Fae's Mischief effect: Lunar-Crystallize Reaction DMG increases by <color=#36ffff>20%/25%/30%/35%/40%</color> . This effect can be triggered even when the equipping character is off-field.\n<color=#ffffffd9>Artifacts</color>",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 2067,
+        "name": "Thundering Fury",
+        "desc": "",
+        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/reliquary/Thundering Fury/flower_of_life_icon.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4-Piece Set</color>\nIncreases the DMG caused by Lunar-Charged by 20%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 3321,
+        "name": "Flower of Paradise Lost",
+        "desc": "",
+        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/50ce09dfa5a91a33aa9cedfb15bcf2d1_864016614991586234.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4-Piece Set</color>\nThe equipping character's Lunar-Bloom reaction DMG is increased by 10%. Additionally, after the equipping character triggers Bloom, Hyperbloom, Lunar-Bloom, or Burgeon, they will gain another 25% bonus to the effect mentioned prior. Each stack of this lasts 10s. Max 4 stacks simultaneously. This effect can only be triggered once per second. The character who equips this can still trigger its effects when not on the field.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8520,
+        "name": "Night of the Sky's Unveiling",
+        "desc": "",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/25c4512875bad223765a5a32c82b09a4_7122872897984003318.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4-Piece Set</color>\nWhen nearby party members trigger Lunar Reactions, if the equipping character is on the field, gain the Gleaming Moon: Intent effect for 4s. All party members' Lunar Reaction DMG is increased by 10% for each different Gleaming Moon effect that party members have. Effects from Gleaming Moon cannot stack.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8521,
+        "name": "Silken Moon's Serenade",
+        "desc": "",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/b8350998129a66e67c1a7691153da68d_6559589601591776539.png",
+        "displayStyle": "card",
+        "menuId": 5
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>4-Piece Set</color>\nWhen dealing Elemental DMG, gain the Gleaming Moon: Devotion effect for 8s. The equipping character can trigger this effect while off-field. All party members' Lunar Reaction DMG is increased by 10% for each different Gleaming Moon effect that party members have. Effects from Gleaming Moon cannot stack.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "DMG Increase Bonus",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "There are some skills that increase the DMG dealt by Lunar Reactions. These bonus are simply added to the final calculation, but being affected by two multipliers: the enemy's Elemental RES and the CRIT DMG multiplier of the triggering character (if the hit crits)."
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Burst</color>\nWhen nearby party members deal Lunar-Bloom DMG, 1 stack of <color=#ffd680>Pale Hymn</color> will be consumed and the DMG dealt will be increased based on Lauma's Elemental Mastery.\n<color=#ffffffd9>2nd Constellation</color>\nThe Elemental Burst <color=#ffd780>Runo: All Hearts Become the Beating Moon</color> is enhanced:\n· <color=#ffd780>Pale Hymn</color> effects are increased: All nearby party members' Lunar-Bloom DMG is further increased by 400% of Lauma's Elemental Mastery.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nThe Base DMG for Lunar-Bloom reactions caused by Nefer's <color=#ffd680>Phantasm Performance</color> is increased by 60% of her Elemental Mastery. This effect is also boosted by <color=#ffd680>Veil of Falsehood</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9123,
+        "name": "Illuga",
+        "desc": "Member of the investigation squad, the Nightmare Orioles. The youngest squad leader among the Lightkeepers.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>Elemental Burst</color>\nLight the lamp, dealing <color=#ffe699>AoE Geo DMG</color> , and gain Haunted Night's Oriole-Song effect for 20s. When this effect is active, Illuga gains 21 stacks of <color=#ffd680>Nightingale's Song</color> . When Normal Attacks, Charged Attacks, Plunging Attacks, Elemental Skills, and Elemental Bursts of nearby active party members deal <color=#ffe699>Geo DMG</color> to opponents, 1 stack of <color=#ffd680>Nightingale's Song</color> is consumed to increase the DMG dealt. Increase in DMG is based on Illuga's Elemental Mastery. If DMG is inflicted by Lunar-Crystallize, DMG dealt will increase further.\n<color=#ffffffd9>4th Ascension passive</color>\n<color=#ffd680>Nightingale's Song</color> 's effects are enhanced: When there are 1/2/3 <color=#80bfff>Hydro</color> or <color=#ffe699>Geo</color> characters in the party, <color=#ffd680>Nightingale's Song</color> will further increase DMG. Increase in DMG is equal to 7%/14%/24% of Illuga's Elemental Mastery. If this aforementioned DMG is inflicted by a Lunar-Crystallize reaction, increase in DMG is equal to 48%/96%/160% of Illuga's Elemental Mastery.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen nearby party members deal Lunar-Crystallize Reaction DMG, consume 1 stack of <color=#ffd680>Field Catalog</color> to increase the DMG dealt. The increase in DMG is equal to 75% of Linnea's DEF.\nAdditionally, when Lumi uses <color=#ffd680>Million Ton Crush</color> in her <color=#ffd680>Ultimate Power Form</color> , Linnea can consume up to 5 stacks of <color=#ffd680>Field Catalog</color> . Each stack will increase the DMG dealt by 150% of Linnea's DEF.\n<color=#ffffffd9>6th Constellation</color>\nWhen consuming <color=#ffd680>Field Catalog</color> , consume twice the original number of stacks, such that the increase in DMG will be boosted to 150% of the original value.",
+        "alignment": "center"
+      },
+      {
+        "type": "Heading",
+        "level": 1,
+        "text": "Elevation Multiplier",
+        "alignment": "center"
+      },
+      {
+        "type": "RichText",
+        "text": "Special DMG Boost effect. It is calculated independently of other DMG Boost effects."
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8398,
+        "name": "Flins",
+        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
+        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\nThe DMG dealt to opponents by Flins's Lunar-Charged reactions is elevated by 35%.\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Charged DMG is elevated by 10%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8396,
+        "name": "Lauma",
+        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Bloom DMG is elevated by 25%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 8894,
+        "name": "Nefer",
+        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : Nefer's Lunar-Bloom DMG is elevated by 15%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9121,
+        "name": "Columbina",
+        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>1st Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>2nd Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 7%.\n<color=#ffffffd9>3rd Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>4th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>5th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>6th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 7%.",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 9122,
+        "name": "Zibai",
+        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Spirit Steed's Stride</color> will change such that it will consume all <color=#ffd680>Phase Shift Radiance</color> . This will elevate the DMG dealt by this instance of <color=#ffd680>Spirit Steed's Stride</color> and the Lunar-Crystallize Reaction DMG dealt by Zibai within the next 3s by 1.6% for every point consumed above 70. This effect cannot <color=#ffffff73>stack</color> .",
+        "alignment": "center"
+      },
+      {
+        "type": "CustomEntry",
+        "epId": 10412,
+        "name": "Linnea",
+        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
+        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
+        "displayStyle": "card",
+        "menuId": 2
+      },
+      {
+        "type": "RichText",
+        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : Lunar-Crystallize Reaction DMG dealt by nearby party members is elevated by 25%.",
+        "alignment": "center"
+      },
       {
         "type": "Heading",
         "level": 1,
@@ -457,738 +1230,6 @@
       {
         "type": "RichText",
         "text": "Lunar Reaction DMG is especially effective at breaking the shield.",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Overview",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "With the introduction of Ineffa in version 5.8 and the Nod-Krai region in version Luna I, Lunar Reactions were also introduced. These are related not to the elements, but to a more ancient and purer energy.\nIn the game's combat interface, the damage numbers for Lunar Reactions are distinguished by appearing slightly tilted with a silver-colored base.\nSimilar to Elemental Reactions, they scale with the level and Elemental Mastery of the character(s) triggering them, and their damage is not increased by general DMG Bonuses or Elemental DMG Bonuses (e.g., Furina's DMG Bonus, or the Elemental DMG Bonus from a Goblet of Eonothem). However, unlike Elemental Reactions, they are capable of landing critical hits.\nThere are three types of Lunar Reactions: Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize, which respectively replace and enhance the Transformative Reactions Electro-Charged, Bloom, and Crystallize when the corresponding Moon Wheel character is in the party. Lunar-Charged retains the mechanics of Electro-Charged while dealing Lunar-Charged DMG instead; Lunar-Bloom enables certain attacks and abilities to deal Lunar-Bloom DMG without affecting the behavior of Dendro Cores; Lunar-Crystallize generates Moondrifts instead of Crystallize Shards, while still counting as obtaining one for related effects."
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Lunar-Charged",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "Lunar-Charged replaces Electro-Charged. Upon activation, thunderclouds form above enemies affected by both Hydro and Electro.\nThese clouds strike every 2 seconds, and disappear 4 seconds after the enemy is no longer affected by both elements.\nDamage is calculated based on the stats of the characters involved — however, contributions are weighted unevenly. After calculating each individual value, the highest is taken, and half of the second, plus one-twelfth of the third and fourth, are added. A character's participation in Thundercloud damage depends on whether they have applied their element within the last 5 seconds."
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Thundercloud Final Lunar-Charged DMG =</color>\n<color=#ffffffd9>= Highest DMG + (1/2 × 2nd) + (1/12 × 3rd) + (1/12 × 4th)</color>\n<color=#ffffffd9>Individual Lunar-Charged DMG =</color>\n<color=#ffffffd9>= 180% × Character LVL Multiplier × (1 + Base Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus + Lunar-Charged Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Electro RES × (100% + [CRIT DMG])</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "In addition to the Thundercloud damage, Direct Lunar-Charged DMG also exists.\nThis version has a larger Reaction Multiplier and is triggered by specific abilities that replace the Character LVL Multiplier with a predefined Property."
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Direct Lunar-Charged DMG =</color>\n<color=#ffffffd9>= 300% × Property × (1 + Base Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus + Lunar-Charged Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Electro RES × (100% + [CRIT DMG])</color>\n<color=#ffffffd9>Direct Lunar-Charged DMG Properties</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 7852,
-        "name": "Ineffa",
-        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Ascension passive</color>\nIf there are thunderclouds created by Lunar-Charged reactions nearby when <color=#ffd780>Birgitta</color> unleashes Discharge attacks, she will initiate an additional attack, dealing <color=#ffacff>AoE Electro DMG</color> equal to <color=#ffffff73>65% of Ineffa's ATK. This</color> DMG is considered Lunar-Charged DMG.\n<color=#ffffffd9>2nd Constellation</color>\nAfter the Elemental Burst <color=#ffd780>Supreme Instruction: Cyclonic Exterminator</color> hits opponents, it will inflict the Punishment Edict status on one of those hit opponents: After a brief delay, or when this opponent is attacked, nearby opponents will take <color=#ffacff>AoE Electro DMG</color> equal <color=#ffffff73>to 300% of Ineffa's ATK. T</color> his DMG is considered Lunar-Charged DMG.\n<color=#ffffffd9>6th Constellation</color>\nWhen Ineffa is affected by the Carrier Flow Composite effect, she will deal <color=#ffacff>AoE Electro DMG</color> equa <color=#ffffff73>l to 135% of her ATK t</color> o opponents in the current active character's vicinity after nearby thunderclouds release bursts of lightning at opponents. This DMG is considered Lunar-Charged DMG. The aforementioned effect can trigger once every 3.5s.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8398,
-        "name": "Flins",
-        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
-        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Burst</color>\nFlins unleashes the true power of his lamp, dealing <color=#ffacff>AoE Electro DMG</color> a <color=#ffffff73>nd, after a short delay, dealing 2 instances of middle-phase (16.24%~29.23% ATK) and 1 instance of final-phase</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(116.93%~210.47% ATK), all of which are considered Lunar-Charged DMG.</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: Flins's Skill is enhanced: If there are thunderclouds nearby, Flins will deal an additional 2 instances of middle-phase Lunar-Charged</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>.</color>\n<color=#ffffff73>After using the special Elemental Skill</color> <color=#ffd780>Northland Spearstorm</color> <color=#ffffff73>, Flins's Elemental Burst</color> <color=#ffd780>Ancient Ritual: Cometh the Night</color> <color=#ffffff73>will be replaced with the special Elemental Burst</color> <color=#ffd780>Thunderous Symphony</color> <color=#ffffff73>for the next 6s.</color>\n<color=#ffd780>Thunderous Symphony</color>\n<color=#ffffff73>Consume less Elemental Energy to unleash a special Elemental Burst. Flins deals a single instance of</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(71.46%~128.62% ATK) that is considered Lunar-Charged DMG.</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: Flins's Skill is enhanced: If there are thunderclouds nearby, Flins will deal an additional instance of Lunar-Charged</color> <color=#ffacff>AoE Electro DMG</color> <color=#ffffff73>(103.94%~187.08% ATK).</color>\n<color=#ffffffd9>2nd Constellation</color>\nFor the next 6s after using the special Elemental Skill <color=#ffd780>Northland Spearstorm</color> , when Flins's next Normal Attack hits an opponent, it will deal an additio <color=#ffffff73>nal 50% of Flins's ATK as</color> <color=#ffacff>AoE Electro DMG</color> . This DMG is considered Lunar-Charged DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd780>Gravity Ripple</color> .\nWhile <color=#ffd780>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating Gravity. 20 <color=#ffd780>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd780>Gravity</color> , and it will be removed when the duration of <color=#ffd780>Gravity</color> <color=#ffd680>Ripple</color> ends.\nOnce <color=#ffd780>Gravity</color> is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumula <color=#ffffff73>ted the most</color> <color=#ffd680>Gravity</color> <color=#ffffff73>for Columbina is Lunar-Charged,</color> <color=#ffd680>Gravity Interference</color> <color=#ffffff73>will deal a single instance of</color> <color=#ffacff>Electro AoE DMG</color> <color=#ffffff73>(4.7%~8.47% Max HP). This D</color> MG is considered Lunar-Charged DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Lunar-Crystallize",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "After Geo meets Hydro, three Moondrifts will appear. After triggering 3 times the Crystallize reaction, the three Moondrifts will initiate Moondrift Harmony, which deals Lunar-Crystallize DMG to nearby opponents. That means three simultaneous Geo attacks, that will take the enemy on which the third Crystallize reaction was triggered as target. If another Crystallize reaction is triggered far enough from the Moondrifts, more of them will be created without destoying the previous ones.\nLunar-Crystallize is similar to Lunar-Charged. While the Individual Lunar-Charged DMG Formula uses a 180% multiplier, and the Direct Lunar-Charged DMG Formula uses 300%, the Lunar-Crystallize DMG Formula uses 96% and 160% respectively."
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moondrifts Lunar-Crystallize DMG =</color>\n<color=#ffffffd9>= 96% × Character LVL Multiplier × (1 + Base Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus + Lunar-Crystallize Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Geo RES × (100% + [CRIT DMG])</color>\n<color=#ffffffd9>Direct Lunar-Crystallize DMG =</color>\n<color=#ffffffd9>= 160% × Property × (1 + Base Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus + Lunar-Crystallize Bonus %) ×</color>\n<color=#ffffffd9>× Enemy Geo RES × (100% + [CRIT DMG])</color>\n<color=#ffffffd9>Direct Lunar-Crystallize DMG Properties</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd680>Gravity Ripple</color> .\nWhile <color=#ffd680>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating <color=#ffd680>Gravity</color> . 20 <color=#ffd680>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd680>Gravity</color> , and it will be removed when the duration of <color=#ffd680>Gravity Ripple</color> ends.\nOnce <color=#ffd680>Gravity</color> is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina is Lunar-Crystallize, <color=#ffd680>Gravity Interference</color> <color=#ffffff73>will deal a single instance of</color> <color=#ffe699>Geo AoE DMG</color> <color=#ffffff73>(8.82%~15.88% Max HP). T</color> his DMG is considered Lunar-Crystallize DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9122,
-        "name": "Zibai",
-        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nSummoning a shadow of her former powers, she switches to the <color=#ffd680>Lunar Phase Shift</color> mode. The Elemental Skill <color=#ffd680>Heaven and Earth Made Manifest</color> will be converted to the Elemental Skill <color=#ffd680>Spirit Steed's Stride</color> : When Zibai has at least 70 <color=#ffd680>Phase Shift Radiance</color> , she can consume 70 <color=#ffd680>Phase Shift Radiance</color> to unleash <color=#ffd680>Spirit Steed's Stride</color> and cause two instances of <color=#ffe699>Geo DMG</color> . The second instance will be <color=#ffffff73>considered Lunar-Crystallize Reaction DMG (140.97%~253.74% DEF).</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> <color=#ffffff73>: While in the</color> <color=#ffd680>Lunar Phase Shift</color> <color=#ffffff73>mode, when Zibai performs Normal Attacks, the fourth attack will deal an additional instance of</color> <color=#ffe699>Geo DMG</color> <color=#ffffff73>, which is considered Lunar-Crystallize Reaction DMG (29.46%~53.02% DEF).</color>\n<color=#ffffffd9>Elemental Burst</color>\nZibai operates the Jadelight Canopy, dealing two instances of <color=#ffe699>Geo DMG</color> , with the second damage instance being considered Lunar-Crystallize Reaction DM <color=#ffffff73>G (177.74%~319.94% DEF).</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 10412,
-        "name": "Linnea",
-        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nIf there are Moondrifts nearby, Lumi will deal <color=#ffe699>AoE Geo DMG</color> to nearby enemies, which will be considered Lunar-Crystallize Reaction DMG (100.0%~180.0% DEF).\nAfter continuous tapping her Elemental Skill or Normal Attack, a full-bellied Lumi will strike in her <color=#ffd780>Ultimate Power Form</color> , dealing an especially powerful instance of <color=#ffe699>AoE Geo DMG</color> that is considered Lunar-Crystallize Reaction DMG (400.0%~720.0% DEF), switching to <color=#ffd680>Standard Power Form</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Lunar-Bloom",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "Lunar-Bloom DMG is a form of direct damage, distinct from Bloom and from Dendro Cores.\nWhen Dendro and Hydro react, instead of the usual \"Bloom\" animation, \"Lunar-Bloom\" appears — creating a regular Dendro Core and granting a stack of Verdant Dew to the team.\nThese stacks appear as a symbol of three small moons below the party icons on the mid-right side of the screen.\nEach stack takes 2.5 seconds to fully charge before the next begins charging, up to three stacks in total.\nIf another Lunar Bloom is triggered before the current stack completes, the next one will begin charging immediately after.\nBefore reaching 3 stacks, some may remain partially filled, but when consumed, only fully charged stacks are used.\nAny partial progress is preserved as long as the Lunar Bloom Enabler remains there.\nThe Dendro Cores created by Lunar-Bloom behave identically to normal Bloom Cores — they may detonate naturally, become Nilou’s Bountiful Cores, or trigger Hyperbloom or Burgeon when infused with Electro or Pyro.\nIn all cases, their damage remains Transformative Reaction DMG without any change.\nJust like Direct Lunar-Charged DMG, Lunar-Bloom DMG uses a predefined Property from the triggering character.\nHowever, its Reaction Multiplier is 100%, allowing it to be effectively ignored in the formula."
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Lunar-Bloom DMG =</color>\n<color=#ffffffd9>= Property × (1 + Base Bonus %) ×</color>\n<color=#ffffffd9>× (1 + EM Bonus + Lunar-Bloom Bonus%)</color>\n<color=#ffffffd9>× Enemy Dendro RES × (100% + [CRIT DMG])</color>\n<color=#ffffffd9>Lunar-Bloom DMG Properties</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8396,
-        "name": "Lauma",
-        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nIf hold, can be unleashed when you have at least 1 Verdant Dew. Lauma consumes all Verdant Dew and intones a Hymn of Eternal Rest, dealing one regular instance of <color=#99ff88>AoE Dendro DMG</color> and another instance of <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>that is considered Lunar-Bloom DMG (152%~273.6% Elemental Mastery Per Verdant Dew).</color>\n<color=#ffffffd9>6th Constellation</color>\nWhen the <color=#ffd680>Frostgrove Sanctuary</color> at <color=#ffffff73>tacks opponents, it will deal 1 additional instance of</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 185% of Lauma's Elemental Mastery. This DMG is considered Lunar-Bloom DMG.</color>\n<color=#ffffff73>When Lauma uses a Normal Attack while she has</color> <color=#ffd680>Pale Hymn</color> <color=#ffffff73>stacks, she will consume 1 stack to convert this to deal</color> <color=#99ff88>Dendro DMG</color> <color=#ffffff73>equal to 150% of her Elemental Mastery. T</color> his DMG is considered Lunar-Bloom DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8894,
-        "name": "Nefer",
-        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nWhen in the <color=#ffd680>Shadow Dance</color> state caused by her Elemental Skill <color=#ffd680>Senet Strategy: Dance of a Thousand Nights</color> , if you have at least 1 Verdant Dew, Nefer's Charged Attacks will be replaced with the special Charged Attack <color=#ffd680>Phantasm Performance</color> , which will not consume Stamina.\nNefer summons shades of herself to perform Coordinated Attacks against enemies. Nefer and the shades will deal 2 and 3 stages of <color=#99ff88>AoE Dendro DMG</color> respec <color=#ffffff73>tively. DMG dealt by the shades is considered Lunar-Bloom DMG (96%~172.8% EM, 96%~172.8% EM, 128%~230.4% EM).</color>\n<color=#ffffffd9>6th Constellation</color>\nWhen Nefer unleashes <color=#ffd680>Phantasm Performance</color> , the second stage of DMG dealt by herself will b <color=#ffffff73>e converted to deal</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 85% of her Elemental Mastery. Additionally, when the attacks from</color> <color=#ffd680>Phantasm Performance</color> <color=#ffffff73>end, an extra instance of</color> <color=#99ff88>AoE Dendro DMG</color> <color=#ffffff73>equal to 120% of Nefer's Elemental Mastery will be dealt. All of the aforementioned DMG is considered</color> Lunar-Bloom DMG dealt by <color=#ffd680>Phantasm Performance</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Charged Attack</color>\nConsumes a certain amount of Stamina to deal <color=#80c0ff>AoE Hydro DMG</color> after a short casting time.\nIf you have at least 1 Verdant Dew, Columbina's Charged Attacks will be replaced with the special Charged Attack <color=#ffd680>Moondew Cleanse</color> , which will not consume Stamina: Consume 1 Verdant Dew to deal 3 instances of <color=#99ff88>AoE Dendro DMG</color> to opponents in front. This <color=#ffffff73>DMG is considered Lunar-Bloom DMG (1.51%~2.72% Max HP ×3).</color>\n<color=#ffffffd9>Elemental Skill</color>\nAfter unleashing Elemental Skill <color=#ffd680>Eternal Tides</color> , Columbina will summon <color=#ffd680>Gravity Ripple</color> .\nWhile <color=#ffd680>Gravity Ripple</color> is on the field, and nearby party members trigger Lunar reactions or inflict Lunar Reaction DMG, Columbina will gain the New Moon's Omen effect for 2s, continuously accumulating <color=#ffd680>Gravity</color> . 20 <color=#ffd680>Gravity</color> can be accumulated every 2s.\nYou can have up to 60 <color=#ffd680>Gravity</color> , and it will be removed when the duration of <color=#ffd680>Gravity Ripple</color> ends.\nOnce Gravity is accumulated to its limit, a special <color=#ffd680>Gravity Interference</color> will be triggered. Different effects will be triggered depending on the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina. If the Lunar reaction type that has accumulated the most <color=#ffd680>Gravity</color> for Columbina is Lunar-Bloom, <color=#ffd680>Gravity Interference</color> will fire 5 Moondew Sigils at surrounding opponents, dealing <color=#99ff88>Dendro DMG</color> . This DM <color=#ffffff73>G is considered Lunar-Bloom DMG (1.41%~2.53% Max HP ×5).</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Base Damage Multiplier",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 7852,
-        "name": "Ineffa",
-        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers the Electro-Charged reaction, it will be converted into the Lunar-Charged reaction, with every 100 ATK that Ineffa has increasing Lunar-Charged's Base DMG by 0.7%, up to a maximum of 14%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8398,
-        "name": "Flins",
-        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
-        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers an Electro-Charged reaction, it will be converted into the Lunar-Charged reaction, with every 100 ATK that Flins has increasing Lunar-Charged's Base DMG by 0.7%, up to a maximum of 14%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8396,
-        "name": "Lauma",
-        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a Bloom reaction is triggered by a party member, it will be converted into the Lunar-Bloom reaction, with every point of Elemental Mastery that Lauma has increasing Lunar-Bloom's Base DMG by 0.0175%, up to a maximum of 14%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8894,
-        "name": "Nefer",
-        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Skill</color>\nEach stack of <color=#ffd680>Veil of Falsehood</color> increases the DMG dealt by Nefer's <color=#ffd680>Phantasm Performance</color> by 8%. The initial maximum number of stacks is 3, with each stack lasting for 9s (each stack's duration is counted independently).\n<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Bloom reaction, it will be converted into the Lunar-Bloom reaction, with every point of Elemental Mastery that Nefer has increasing Lunar-Bloom's Base DMG by 0.0175%, up to a maximum of 14%.\n<color=#ffffffd9>1st Constellation</color>\nThe Base DMG for Lunar-Bloom reactions caused by Nefer's <color=#ffd680>Phantasm Performance</color> is increased by 60% of her Elemental Mastery. This effect is also boosted by <color=#ffd680>Veil of Falsehood</color> .\n<color=#ffffffd9>2nd Constellation</color>\nEnhances the effects of the Ascension Talent <color=#ffd680>A Wager of Moonlight</color> : Extends <color=#ffd680>Veil of Falsehood</color> 's duration by 5s, and increases its stack limit to 5, as well as causing <color=#ffd680>Phantasm Performance</color> to deal up to 140% of its original DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers an Electro-Charged, Bloom, or Hydro-Crystallize reaction, it will be converted into a Lunar-Charged, Lunar-Bloom, or Lunar-Crystallize reaction respectively. Lunar Reaction DMG inflicted by party members gain a Base DMG increase based on Columbina's Max HP. For every 1,000 points of Max HP, the Base DMG of Lunar reactions is increased by 0.2%, up to a maximum of 7%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9122,
-        "name": "Zibai",
-        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Hydro Crystallize reaction, it will be converted into the Lunar-Crystallize reaction, with every 100 DEF that Zibai has increasing Lunar-Crystallize's Base DMG by 0.7%, up to a maximum of 14%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 10412,
-        "name": "Linnea",
-        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Moonsign Benediction passive</color>\nWhen a party member triggers a Hydro Crystallize reaction, it will be converted into the Lunar-Crystallize reaction, with every 100 DEF that Linnea has increasing Lunar-Crystallize's Base DMG by 0.7%, up to a maximum of 14%.",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "EM Bonus Multiplier",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "When <color=#ffd680>Moonsign: Ascendant Gleam</color> is active, and non-Moonsign characters use their Skills or Bursts, the Elemental Mastery Bonus (EM Bonus) can be further increased by up to 36% in total.\nThe increase depends on the element of the character activating their Skill or Burst, and on the corresponding stat:\nHydro: +0.6% per 1000 Max HP\nPyro / Electro / Cryo: +0.9% per 100 ATK\nGeo: +1% per 100 DEF\nAnemo / Dendro: +2.25% per 100 EM"
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>[ (6 × EM) / (EM + 2000) ] + [ 0~36%]</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Reaction Bonus Multiplier",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Characters</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 7852,
-        "name": "Ineffa",
-        "desc": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen Ineffa activates her Optical Flow Shield Barrier, all nearby party members will gain the Carrier Flow Composite effect for 20s: Increases Lunar-Charged DMG by 2.5% for every 100 ATK that Ineffa has, up to a maximum of 50%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8398,
-        "name": "Flins",
-        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
-        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Ascension passive</color>\n<color=#ffd780>Moonsign: Ascendant Gleam</color> : Lunar-Charged reactions triggered by Flins will deal an additional 20% DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8397,
-        "name": "Aino",
-        "desc": "A genius mechanic and inventor from Nod-Krai who loves interesting machines and sweet treats.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\nFor the next 15s after using the Elemental Burst <color=#ffd680>Precision Hydronic Cooler</color> , DMG from nearby active characters' Electro-Charged, Bloom, Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize reactions is increased by 15%.\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : DMG from the aforementioned reactions will be further increased by 20%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 37,
-        "name": "Mona",
-        "desc": "A mysterious young astrologer who proclaims herself to be \"Astrologist Mona Megistus,\" and who possesses abilities to match the title. Erudite, but prideful.",
-        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen any of your own party members hits an opponent affected by an Omen, Lunar-Charged DMG and Lunar-Crystallize DMG increase by 15%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 3609,
-        "name": "Baizhu",
-        "desc": "<p>The owner of Bubu Pharmacy, who is rarely seen without the white snake named Changsheng. His medicinal knowledge is encyclopedic, and his personal intrigues subtle. </p>",
-        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/05599650d7f42e1c4adde373de6b297d_8001303176243726128.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>4th Ascension passive</color>\nCharacters who are healed by <color=#ffd680>Seamless Shields</color> will gain the Year of Verdant Favor effect: Each 1,000 Max HP that Baizhu possesses that does not exceed 50,000 will increase their Lunar-Bloom DMG by 0.7%. This effect lasts 6s.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 7627,
-        "name": "Ifa",
-        "desc": "A vet from the Flower-Feather Clan who cherishes the life he leads alongside all manner of living things — people, animals, you name it.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Ascension passive</color>\nWhen Ifa is in the Nightsoul's Blessing state, every 1 Nightsoul point out of the total in his entire party will grant him 1 <color=#ffd680>Rescue Essentials</color> point. Each <color=#ffd680>Rescue Essentials</color> point Ifa has will increase the Swirl and Electro-Charged DMG dealt by nearby party members by 1.5%, and their Lunar-Charged DMG dealt by 0.2%. Max 150 points. These points will be cleared when his Nightsoul's Blessing state ends.\n<color=#ffffffd9>2nd Constellation</color>\nWhen Ifa is in the Nightsoul's Blessing state, every Nightsoul point the party has above a total of 60 will grant Ifa 4 additional <color=#ffd680>Rescue Essentials</color> points. Additionally, Ifa's <color=#ffd680>Rescue Essentials</color> limit is increased by 50.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8396,
-        "name": "Lauma",
-        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>2nd Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Bloom DMG is increased by 40%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Burst</color>\nHills and tides unite under the silver light of a pristine new moon. Temporarily transforms the surrounding terrain into Lunar Domain, dealing <color=#80bfff>AoE Hydro DMG</color> . When current active characters are within the Lunar Domain, Lunar Reaction DMG inflicted by all party members will increase.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9122,
-        "name": "Zibai",
-        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Constellation</color>\nEach time you switch to the <color=#ffd680>Lunar Phase Shift</color> mode, the first <color=#ffd680>Spirit Steed's Stride</color> 's 2nd-hit Lunar-Crystallize Reaction DMG is increased by 220%.\n<color=#ffffffd9>2nd Constellation</color>\nWhen in the <color=#ffd680>Lunar Phase Shift</color> mode, all nearby party members' Lunar-Crystallize Reaction DMG is increased by 30%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9123,
-        "name": "Illuga",
-        "desc": "Member of the investigation squad, the Nightmare Orioles. The youngest squad leader among the Lightkeepers.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Burst</color>\nLight the lamp, dealing <color=#ffe699>AoE Geo DMG</color> , and gain Haunted Night's Oriole-Song effect for 20s. When this effect is active, Illuga gains 21 stacks of <color=#ffd680>Nightingale's Song</color> . When Normal Attacks, Charged Attacks, Plunging Attacks, Elemental Skills, and Elemental Bursts of nearby active party members deal <color=#ffe699>Geo DMG</color> to opponents, 1 stack of <color=#ffd680>Nightingale's Song</color> is consumed to increase the DMG dealt. Increase in DMG is based on Illuga's Elemental Mastery. If DMG is inflicted by Lunar-Crystallize, DMG dealt will increase further.\n<color=#ffffffd9>4th Ascension passive</color>\n<color=#ffd680>Nightingale's Song</color> 's effects are enhanced: When there are 1/2/3 <color=#80bfff>Hydro</color> or <color=#ffe699>Geo</color> characters in the party, <color=#ffd680>Nightingale's Song</color> will further increase DMG. Increase in DMG is equal to 7%/14%/24% of Illuga's Elemental Mastery. If this aforementioned DMG is inflicted by a Lunar-Crystallize reaction, increase in DMG is equal to 48%/96%/160% of Illuga's Elemental Mastery.\n<color=#ffffffd9>Weapons</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8299,
-        "name": "Fractured Halo",
-        "desc": "A spinning mechanical blade produced by the Clink-Clank Krumkake Craftshop that seems to hide secrets from a bygone era...",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/21/6f0271a3d35033b8ec7260faa56b8cc1_2090404062568539078.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "If the equipping character creates a Shield while this effect is active, they will gain the Electrifying Edict effect for 20s: All nearby party members deal <color=#37ffff>40%/50%/60%/70%/80%</color> more Lunar-Charged DMG.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8517,
-        "name": "Blackmarrow Lantern",
-        "desc": "A lantern that emits a faint, ghostly glow, contained by a midnight-black alloy that resembles interlocking bones. It is said to have once been revered as a precious treasure by a certain secret organization.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/fca1d073841a27aa921fb0cdadcc1814_4456705496709264629.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "Lunar-Bloom DMG is increased by <color=#37ffff>12%/15%/18%/21%/24%</color> . Moonsign: Ascendant Gleam: Lunar-Bloom DMG is increased by an additional <color=#37ffff>12%/15%/18%/21%/24%</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8514,
-        "name": "Prospector's Shovel",
-        "desc": "A polearm that appears to have been crafted from a metal agricultural tool. At first glance, it could not look more ordinary, yet its discreet design hides fittings that are both lavish and undeniably exquisite.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/02b62205aa9b8bbf8db3f7dfd81c2722_4251757494889514703.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "Lunar-Charged DMG is increased by <color=#37ffff>12%/15%/18%/21%/24%</color> . Moonsign: Ascendant Gleam: Lunar-Charged DMG is increased by an additional <color=#37ffff>12%/15%/18%/21%/24%</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8838,
-        "name": "Bloodsoaked Ruins",
-        "desc": "A long spear tainted black by unrelenting battle, it shines with an ethereal glow beneath the ghostly blue light of lantern-fire.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/f842bb3bf454987301dd1bedd3be0c06_372682473601768051.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "For 3.5s after using an Elemental Burst, the equipping character's Lunar-Charged DMG dealt to opponents is increased by <color=#37ffff>36%/48%/60%/72%/84%</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8836,
-        "name": "Nightweaver's Looking Glass",
-        "desc": "A mirror crafted from flawless silver that is said to have witnessed the birth of the Moon Maiden. It is seen as a relic of unrivalled provenance by the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/d28b849e0abef976114ea7ecef92960e_4616051474368823347.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "When the equipping character's Elemental Skill deals Hydro or Dendro DMG, they will gain Prayer of the Far North. When nearby party members trigger Lunar-Bloom reactions, the equipping character gains New Moon Verse. When both Prayer of the Far North and New Moon Verse are in effect, all nearby party members' Lunar-Bloom DMG is increased by <color=#37ffff>40%/50%/60%/70%/80%</color> . This effect cannot stack. The aforementioned effects can be triggered even if the equipping character is off-field.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 10547,
-        "name": "Golden Frostbound Oath",
-        "desc": "A longbow carved from ancient whitewood, once, in ages past, wielded by the Jack Frost King of the northern lands.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/56dfea855cb96781fc3fa4409463e523_641344848709162695.png",
-        "displayStyle": "card",
-        "menuId": 4
-      },
-      {
-        "type": "RichText",
-        "text": "When the equipping character's Elemental Skill or Lunar-Crystallize attacks hit opponents, gain the Frost Fae's Favor effect for 6s: Lunar-Crystallize Reaction DMG increases by <color=#36ffff>40%/50%/60%/70%/80%</color> . While this effect is active, if there are Moondrifts near the equipping character, all other nearby party members will gain the Frost Fae's Mischief effect: Lunar-Crystallize Reaction DMG increases by <color=#36ffff>20%/25%/30%/35%/40%</color> . This effect can be triggered even when the equipping character is off-field.\n<color=#ffffffd9>Artifacts</color>",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 2067,
-        "name": "Thundering Fury",
-        "desc": "",
-        "iconUrl": "https://bbs.hoyolab.com/hoyowiki/picture/reliquary/Thundering Fury/flower_of_life_icon.png",
-        "displayStyle": "card",
-        "menuId": 5
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>4-Piece Set</color>\nIncreases the DMG caused by Lunar-Charged by 20%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 3321,
-        "name": "Flower of Paradise Lost",
-        "desc": "",
-        "iconUrl": "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/50ce09dfa5a91a33aa9cedfb15bcf2d1_864016614991586234.png",
-        "displayStyle": "card",
-        "menuId": 5
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>4-Piece Set</color>\nThe equipping character's Lunar-Bloom reaction DMG is increased by 10%. Additionally, after the equipping character triggers Bloom, Hyperbloom, Lunar-Bloom, or Burgeon, they will gain another 25% bonus to the effect mentioned prior. Each stack of this lasts 10s. Max 4 stacks simultaneously. This effect can only be triggered once per second. The character who equips this can still trigger its effects when not on the field.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8520,
-        "name": "Night of the Sky's Unveiling",
-        "desc": "",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/25c4512875bad223765a5a32c82b09a4_7122872897984003318.png",
-        "displayStyle": "card",
-        "menuId": 5
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>4-Piece Set</color>\nWhen nearby party members trigger Lunar Reactions, if the equipping character is on the field, gain the Gleaming Moon: Intent effect for 4s. All party members' Lunar Reaction DMG is increased by 10% for each different Gleaming Moon effect that party members have. Effects from Gleaming Moon cannot stack.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8521,
-        "name": "Silken Moon's Serenade",
-        "desc": "",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/01/b8350998129a66e67c1a7691153da68d_6559589601591776539.png",
-        "displayStyle": "card",
-        "menuId": 5
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>4-Piece Set</color>\nWhen dealing Elemental DMG, gain the Gleaming Moon: Devotion effect for 8s. The equipping character can trigger this effect while off-field. All party members' Lunar Reaction DMG is increased by 10% for each different Gleaming Moon effect that party members have. Effects from Gleaming Moon cannot stack.",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "DMG Increase Bonus",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "There are some skills that increase the DMG dealt by Lunar Reactions. These bonus are simply added to the final calculation, but being affected by two multipliers: the enemy's Elemental RES and the CRIT DMG multiplier of the triggering character (if the hit crits)."
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8396,
-        "name": "Lauma",
-        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>Elemental Burst</color>\nWhen nearby party members deal Lunar-Bloom DMG, 1 stack of <color=#ffd680>Pale Hymn</color> will be consumed and the DMG dealt will be increased based on Lauma's Elemental Mastery.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 10412,
-        "name": "Linnea",
-        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Constellation</color>\nWhen nearby party members deal Lunar-Crystallize Reaction DMG, consume 1 stack of <color=#ffd680>Field Catalog</color> to increase the DMG dealt. The increase in DMG is equal to 75% of Linnea's DEF.\nAdditionally, when Lumi uses <color=#ffd680>Million Ton Crush</color> in her <color=#ffd680>Ultimate Power Form</color> , Linnea can consume up to 5 stacks of <color=#ffd680>Field Catalog</color> . Each stack will increase the DMG dealt by 150% of Linnea's DEF.\n<color=#ffffffd9>6th Constellation</color>\nWhen consuming <color=#ffd680>Field Catalog</color> , consume twice the original number of stacks, such that the increase in DMG will be boosted to 150% of the original value.",
-        "alignment": "center"
-      },
-      {
-        "type": "Heading",
-        "level": 1,
-        "text": "Elevation Multiplier",
-        "alignment": "center"
-      },
-      {
-        "type": "RichText",
-        "text": "Special DMG Boost effect. It is calculated independently of other DMG Boost effects."
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8398,
-        "name": "Flins",
-        "desc": "<p>A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly. </p>",
-        "iconUrl": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\nThe DMG dealt to opponents by Flins's Lunar-Charged reactions is elevated by 35%.\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Charged DMG is elevated by 10%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8396,
-        "name": "Lauma",
-        "desc": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : All nearby party members' Lunar-Bloom DMG is elevated by 25%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 8894,
-        "name": "Nefer",
-        "desc": "The remarkably resourceful owner of the Curatorium of Secrets.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : Nefer's Lunar-Bloom DMG is elevated by 15%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9121,
-        "name": "Columbina",
-        "desc": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>1st Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>2nd Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 7%.\n<color=#ffffffd9>3rd Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>4th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>5th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 1.5%.\n<color=#ffffffd9>6th Constellation</color>\nAll nearby party members' Lunar Reaction DMG is elevated by 7%.",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 9122,
-        "name": "Zibai",
-        "desc": "The White Horse Adeptus from Liyue's legends, known as Zibai. The most mysterious figure in Liyue's myths.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Spirit Steed's Stride</color> will change such that it will consume all <color=#ffd680>Phase Shift Radiance</color> . This will elevate the DMG dealt by this instance of <color=#ffd680>Spirit Steed's Stride</color> and the Lunar-Crystallize Reaction DMG dealt by Zibai within the next 3s by 1.6% for every point consumed above 70. This effect cannot <color=#ffffff73>stack</color> .",
-        "alignment": "center"
-      },
-      {
-        "type": "CustomEntry",
-        "epId": 10412,
-        "name": "Linnea",
-        "desc": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
-        "iconUrl": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png",
-        "displayStyle": "card",
-        "menuId": 2
-      },
-      {
-        "type": "RichText",
-        "text": "<color=#ffffffd9>6th Constellation</color>\n<color=#ffd680>Moonsign: Ascendant Gleam</color> : Lunar-Crystallize Reaction DMG dealt by nearby party members is elevated by 25%.",
         "alignment": "center"
       }
     ]
